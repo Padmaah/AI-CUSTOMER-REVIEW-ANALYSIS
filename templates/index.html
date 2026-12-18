@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIGITIFYU – AI CUSTOMER REVIEW ANALYZER</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile Sidebar Overlay -->
+    <div id="sidebarOverlay" class="sidebar-overlay" aria-hidden="true"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary Navigation">
+      <div class="sidebar-brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+            <path d="M2 17l10 5 10-5" />
+            <path d="M2 12l10 5 10-5" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">DIGITIFYU</span>
+          <span class="brand-subtitle">AI Review Analyzer</span>
+        </div>
+        <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <p class="nav-group-label">Analytics Workspace</p>
+
+        <button class="nav-item active" type="button" data-section="dashboard">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="7" height="9" rx="1.5" />
+            <rect x="14" y="3" width="7" height="5" rx="1.5" />
+            <rect x="14" y="12" width="7" height="9" rx="1.5" />
+            <rect x="3" y="16" width="7" height="5" rx="1.5" />
+          </svg>
+          <span>Dashboard</span>
+        </button>
+
+        <button class="nav-item" type="button" data-section="upload">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="17 8 12 3 7 8" />
+            <line x1="12" y1="3" x2="12" y2="15" />
+          </svg>
+          <span>Upload Reviews</span>
+        </button>
+
+        <button class="nav-item" type="button" data-section="reviews">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+          <span>Review Analysis</span>
+          <span id="navReviewsBadge" class="nav-badge hidden">0</span>
+        </button>
+
+        <button class="nav-item" type="button" data-section="insights">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <line x1="12" y1="16" x2="12" y2="12" />
+            <line x1="12" y1="8" x2="12.01" y2="8" />
+          </svg>
+          <span>Customer Insights</span>
+        </button>
+
+        <button class="nav-item" type="button" data-section="recommendations">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18h6" />
+            <path d="M10 22h4" />
+            <path d="M12 2a7 7 0 0 0-4 12.74V17h8v-2.26A7 7 0 0 0 12 2z" />
+          </svg>
+          <span>Business Recommendations</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="dataset-status-card">
+          <span class="status-label">Active Dataset</span>
+          <strong id="sidebarDatasetName" class="status-value">No file analyzed yet</strong>
+          <span id="sidebarDatasetMeta" class="status-meta">Upload CSV/Excel or load sample</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <div class="main-wrapper">
+      <!-- Top Header -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="openSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Open navigation menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="6" x2="21" y2="6" />
+              <line x1="3" y1="12" x2="21" y2="12" />
+              <line x1="3" y1="18" x2="21" y2="18" />
+            </svg>
+          </button>
+          <div>
+            <h1 class="app-title">DIGITIFYU – AI CUSTOMER REVIEW ANALYZER</h1>
+            <p id="pageSubtitle" class="app-subtitle">VADER Sentiment Intelligence &amp; Evidence-Based Customer Insights</p>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button id="topLoadSampleBtn" class="btn btn-outline btn-sm" type="button">
+            Load Sample Data
+          </button>
+          <button id="topUploadBtn" class="btn btn-primary btn-sm" type="button">
+            + Upload Reviews
+          </button>
+        </div>
+      </header>
+
+      <!-- Global Alert / Notification Banner -->
+      <div id="alertBanner" class="alert-banner hidden" role="alert">
+        <div class="alert-content">
+          <span id="alertIcon" class="alert-icon" aria-hidden="true">!</span>
+          <span id="alertMessage"></span>
+        </div>
+        <button id="closeAlertBtn" class="alert-close" type="button" aria-label="Dismiss message">&times;</button>
+      </div>
+
+      <!-- Loading Overlay -->
+      <div id="loadingOverlay" class="loading-overlay hidden" aria-live="polite">
+        <div class="spinner-card">
+          <div class="spinner"></div>
+          <p id="loadingText">Analyzing customer reviews with VADER NLP...</p>
+        </div>
+      </div>
+
+      <main class="content-area">
+        <!-- ==================== 1. DASHBOARD SECTION ==================== -->
+        <section id="section-dashboard" class="page-section active" aria-labelledby="dashboardHeading">
+          <div class="section-header">
+            <div>
+              <h2 id="dashboardHeading" class="section-title">Executive Sentiment Dashboard</h2>
+              <p class="section-desc">Real-time sentiment distribution and score breakdown computed directly from your uploaded reviews.</p>
+            </div>
+            <div id="dashboardExportGroup" class="action-group hidden">
+              <button class="btn btn-outline btn-sm export-csv-btn" type="button">Export CSV</button>
+              <button class="btn btn-secondary btn-sm export-excel-btn" type="button">Export Excel</button>
+            </div>
+          </div>
+
+          <!-- Empty State Banner (Visible until dataset is analyzed) -->
+          <div id="dashboardEmptyState" class="empty-hero-card">
+            <div class="empty-hero-badge">AI NLP READY</div>
+            <h3>Turn Raw Customer Reviews into Actionable Insights</h3>
+            <p>
+              Upload a CSV or Excel spreadsheet containing customer feedback, or explore the platform immediately using the built-in 40-review sample dataset. All metrics, charts, and recommendations are generated dynamically from real data.
+            </p>
+            <div class="empty-hero-actions">
+              <button id="emptyUploadBtn" class="btn btn-primary" type="button">Upload CSV / Excel File</button>
+              <button id="emptySampleBtn" class="btn btn-outline" type="button">Analyze Sample Dataset</button>
+              <a class="btn btn-ghost" href="/api/download-sample">Download Sample CSV</a>
+            </div>
+          </div>
+
+          <!-- KPI Cards -->
+          <div class="kpi-grid">
+            <article class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Total Valid Reviews</span>
+                <span class="kpi-icon kpi-icon-purple">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                  </svg>
+                </span>
+              </div>
+              <div id="kpiTotal" class="kpi-value">--</div>
+              <div id="kpiTotalSub" class="kpi-sub">Awaiting dataset upload</div>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Positive Reviews</span>
+                <span class="kpi-icon kpi-icon-green">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3" />
+                  </svg>
+                </span>
+              </div>
+              <div id="kpiPositive" class="kpi-value text-positive">--</div>
+              <div id="kpiPositivePct" class="kpi-sub">0.0% of total</div>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Negative Reviews</span>
+                <span class="kpi-icon kpi-icon-red">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17" />
+                  </svg>
+                </span>
+              </div>
+              <div id="kpiNegative" class="kpi-value text-negative">--</div>
+              <div id="kpiNegativePct" class="kpi-sub">0.0% of total</div>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Neutral Reviews</span>
+                <span class="kpi-icon kpi-icon-blue">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10" />
+                    <line x1="8" y1="12" x2="16" y2="12" />
+                  </svg>
+                </span>
+              </div>
+              <div id="kpiNeutral" class="kpi-value text-neutral">--</div>
+              <div id="kpiNeutralPct" class="kpi-sub">0.0% of total</div>
+            </article>
+          </div>
+
+          <!-- Sentiment Percentage Bar + Avg Compound Strip -->
+          <div id="sentimentRatioCard" class="card hidden">
+            <div class="ratio-header">
+              <div>
+                <h3 class="card-title">Sentiment Share Breakdown</h3>
+                <p id="datasetColumnMeta" class="card-subtitle"></p>
+              </div>
+              <div class="compound-pill">
+                <span>Avg VADER Compound:</span>
+                <strong id="avgCompoundValue">0.000</strong>
+              </div>
+            </div>
+            <div class="stacked-bar" aria-label="Sentiment proportion bar">
+              <div id="barPos" class="stacked-segment seg-pos" style="width: 0%"></div>
+              <div id="barNeu" class="stacked-segment seg-neu" style="width: 0%"></div>
+              <div id="barNeg" class="stacked-segment seg-neg" style="width: 0%"></div>
+            </div>
+            <div class="ratio-legend">
+              <span><i class="dot dot-pos"></i> Positive <strong id="legendPosPct">0%</strong></span>
+              <span><i class="dot dot-neu"></i> Neutral <strong id="legendNeuPct">0%</strong></span>
+              <span><i class="dot dot-neg"></i> Negative <strong id="legendNegPct">0%</strong></span>
+            </div>
+          </div>
+
+          <!-- Interactive Charts Row -->
+          <div class="charts-grid">
+            <article class="card chart-card">
+              <div class="card-header-inline">
+                <div>
+                  <h3 class="card-title">Sentiment Distribution (Pie Chart)</h3>
+                  <p class="card-subtitle">Proportion of Positive, Neutral, and Negative reviews</p>
+                </div>
+              </div>
+              <div class="chart-container">
+                <canvas id="sentimentPieChart"></canvas>
+                <div id="pieEmptyOverlay" class="chart-empty-msg">Analyze a dataset to render chart</div>
+              </div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card-header-inline">
+                <div>
+                  <h3 class="card-title">Sentiment Intensity (Bar Chart)</h3>
+                  <p class="card-subtitle">Review counts across VADER compound score bands</p>
+                </div>
+              </div>
+              <div class="chart-container">
+                <canvas id="sentimentBarChart"></canvas>
+                <div id="barEmptyOverlay" class="chart-empty-msg">Analyze a dataset to render chart</div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ==================== 2. UPLOAD REVIEWS SECTION ==================== -->
+        <section id="section-upload" class="page-section" aria-labelledby="uploadHeading">
+          <div class="section-header">
+            <div>
+              <h2 id="uploadHeading" class="section-title">Upload Customer Reviews</h2>
+              <p class="section-desc">Import a CSV or Excel dataset (up to 10 MB). Review columns are detected automatically or can be selected manually.</p>
+            </div>
+            <a class="btn btn-outline btn-sm" href="/api/download-sample">Download Sample CSV</a>
+          </div>
+
+          <div class="upload-layout">
+            <div class="card upload-card">
+              <form id="uploadForm">
+                <div id="dropZone" class="drop-zone" tabindex="0" role="button" aria-label="Choose or drop CSV or Excel file">
+                  <input id="fileInput" type="file" accept=".csv,.xlsx,.xls" hidden />
+                  <div class="drop-zone-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                      <polyline points="17 8 12 3 7 8" />
+                      <line x1="12" y1="3" x2="12" y2="15" />
+                    </svg>
+                  </div>
+                  <h4>Drag &amp; drop your review file here</h4>
+                  <p>or <span class="link-accent">browse from your computer</span></p>
+                  <small>Accepted formats: <strong>.csv</strong>, <strong>.xlsx</strong>, <strong>.xls</strong> &bull; Max size: <strong>10 MB</strong></small>
+                </div>
+
+                <!-- Selected File Preview & Column Mapping -->
+                <div id="selectedFilePanel" class="selected-file-panel hidden">
+                  <div class="file-meta-row">
+                    <div>
+                      <strong id="selectedFileName">dataset.csv</strong>
+                      <span id="selectedFileDetails" class="file-details"></span>
+                    </div>
+                    <button id="clearFileBtn" class="btn btn-ghost btn-sm" type="button">Remove</button>
+                  </div>
+
+                  <div class="column-selector-group">
+                    <label for="columnSelect">Review Text Column</label>
+                    <select id="columnSelect" class="form-select">
+                      <option value="">Auto-detect review column</option>
+                    </select>
+                    <small class="help-text">We automatically detect common names like <code>review_text</code>, <code>feedback</code>, or <code>comment</code>. Override if needed.</small>
+                  </div>
+                </div>
+
+                <div class="upload-actions">
+                  <button id="analyzeSubmitBtn" class="btn btn-primary" type="submit" disabled>
+                    Run AI Sentiment Analysis
+                  </button>
+                  <button id="uploadSampleBtn" class="btn btn-outline" type="button">
+                    Try Built-in Sample Dataset
+                  </button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="card guide-card">
+              <h3 class="card-title">Dataset Guidelines</h3>
+              <ul class="checklist">
+                <li>
+                  <strong>Supported Files:</strong> Standard UTF-8 or Windows CSV files and Excel workbooks (<code>.xlsx</code>, <code>.xls</code>).
+                </li>
+                <li>
+                  <strong>Required Content:</strong> At least one text column containing customer reviews, comments, or feedback.
+                </li>
+                <li>
+                  <strong>Optional Metadata:</strong> Columns such as <code>customer_name</code>, <code>date</code>, <code>service_category</code>, or <code>rating</code> are automatically linked in the Review Explorer and exports.
+                </li>
+                <li>
+                  <strong>Data Cleaning:</strong> Blank or missing review rows are safely skipped and reported in the summary metrics.
+                </li>
+                <li>
+                  <strong>VADER Scoring Rules:</strong> Compound &ge; <code>0.05</code> is Positive, &le; <code>-0.05</code> is Negative, and in between is Neutral.
+                </li>
+              </ul>
+            </aside>
+          </div>
+        </section>
+
+        <!-- ==================== 3. REVIEW ANALYSIS SECTION ==================== -->
+        <section id="section-reviews" class="page-section" aria-labelledby="reviewsHeading">
+          <div class="section-header">
+            <div>
+              <h2 id="reviewsHeading" class="section-title">Individual Review Analysis</h2>
+              <p class="section-desc">Search, filter by sentiment, inspect VADER scores, and export analyzed results.</p>
+            </div>
+            <div class="action-group">
+              <button class="btn btn-outline btn-sm export-csv-btn" type="button" disabled>Export CSV</button>
+              <button class="btn btn-secondary btn-sm export-excel-btn" type="button" disabled>Export Excel</button>
+            </div>
+          </div>
+
+          <!-- Filter Toolbar -->
+          <div class="card toolbar-card">
+            <div class="toolbar-grid">
+              <div class="search-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+                <input id="reviewSearchInput" type="search" placeholder="Search review text, customer, or category..." aria-label="Search reviews" />
+              </div>
+
+              <div class="filter-pills" role="group" aria-label="Filter by sentiment">
+                <button class="pill-btn active" type="button" data-filter="ALL">All</button>
+                <button class="pill-btn" type="button" data-filter="Positive">Positive</button>
+                <button class="pill-btn" type="button" data-filter="Negative">Negative</button>
+                <button class="pill-btn" type="button" data-filter="Neutral">Neutral</button>
+              </div>
+
+              <select id="reviewSortSelect" class="form-select sort-select" aria-label="Sort reviews">
+                <option value="row">Sort: Original Order</option>
+                <option value="compound_desc">Sort: Most Positive First</option>
+                <option value="compound_asc">Sort: Most Negative First</option>
+              </select>
+            </div>
+            <div class="toolbar-meta">
+              <span id="reviewCountLabel">No reviews loaded yet.</span>
+            </div>
+          </div>
+
+          <!-- Reviews Table -->
+          <div class="card table-card">
+            <div class="table-responsive">
+              <table class="reviews-table">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Customer / Meta</th>
+                    <th>Customer Review</th>
+                    <th>Sentiment</th>
+                    <th>Compound Score</th>
+                    <th>Pos / Neu / Neg</th>
+                  </tr>
+                </thead>
+                <tbody id="reviewsTableBody">
+                  <tr>
+                    <td colspan="6" class="table-empty-cell">
+                      Upload a CSV/Excel file or load the sample dataset to inspect individual review scores.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 4. CUSTOMER INSIGHTS SECTION ==================== -->
+        <section id="section-insights" class="page-section" aria-labelledby="insightsHeading">
+          <div class="section-header">
+            <div>
+              <h2 id="insightsHeading" class="section-title">Customer Feedback Insights</h2>
+              <p class="section-desc">Evidence-backed themes, common complaints, appreciated strengths, and top positive/negative keywords.</p>
+            </div>
+          </div>
+
+          <div id="insightsEmptyBanner" class="card empty-inline-card">
+            <p>No insights extracted yet. Analyze a review dataset to view real complaints, appreciated services, and keyword frequencies.</p>
+          </div>
+
+          <div id="insightsContent" class="hidden">
+            <!-- Theme Breakdown Chart -->
+            <article class="card chart-card mb-24">
+              <div class="card-header-inline">
+                <div>
+                  <h3 class="card-title">Detected Service Themes: Positive vs. Negative Mentions</h3>
+                  <p class="card-subtitle">Only themes actually present in your uploaded reviews are displayed</p>
+                </div>
+              </div>
+              <div class="chart-container chart-container-tall">
+                <canvas id="themeBarChart"></canvas>
+              </div>
+            </article>
+
+            <!-- Keywords Side-by-Side -->
+            <div class="two-col-grid mb-24">
+              <article class="card">
+                <h3 class="card-title text-positive">Frequently Occurring Positive Keywords</h3>
+                <p class="card-subtitle">Top words appearing inside Positive customer reviews</p>
+                <div id="positiveKeywordsList" class="keyword-cloud"></div>
+              </article>
+
+              <article class="card">
+                <h3 class="card-title text-negative">Frequently Occurring Negative Keywords</h3>
+                <p class="card-subtitle">Top words appearing inside Negative customer reviews</p>
+                <div id="negativeKeywordsList" class="keyword-cloud"></div>
+              </article>
+            </div>
+
+            <!-- Complaints & Appreciated Services -->
+            <div class="two-col-grid mb-24">
+              <article class="card">
+                <h3 class="card-title">Common Customer Complaints</h3>
+                <p class="card-subtitle">Recurring pain points supported by actual negative review quotes</p>
+                <div id="complaintsList" class="insight-stack"></div>
+              </article>
+
+              <article class="card">
+                <h3 class="card-title">Frequently Appreciated Services</h3>
+                <p class="card-subtitle">Strengths customers consistently praise in positive reviews</p>
+                <div id="appreciatedList" class="insight-stack"></div>
+              </article>
+            </div>
+
+            <!-- Areas Requiring Improvement -->
+            <article class="card">
+              <h3 class="card-title">Areas Requiring Improvement</h3>
+              <p class="card-subtitle">Prioritized by volume and percentage of negative mentions in your dataset</p>
+              <div class="table-responsive">
+                <table class="reviews-table">
+                  <thead>
+                    <tr>
+                      <th>Area / Theme</th>
+                      <th>Observed Focus</th>
+                      <th>Negative Mentions</th>
+                      <th>Theme Negative Rate</th>
+                      <th>Priority</th>
+                    </tr>
+                  </thead>
+                  <tbody id="improvementTableBody"></tbody>
+                </table>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- ==================== 5. BUSINESS RECOMMENDATIONS SECTION ==================== -->
+        <section id="section-recommendations" class="page-section" aria-labelledby="recsHeading">
+          <div class="section-header">
+            <div>
+              <h2 id="recsHeading" class="section-title">Business Recommendations</h2>
+              <p class="section-desc">Practical action plans strictly grounded in detected review themes, counts, and real customer quotes.</p>
+            </div>
+          </div>
+
+          <div id="recsEmptyBanner" class="card empty-inline-card">
+            <p>Upload and analyze customer reviews to generate tailored, evidence-backed business recommendations.</p>
+          </div>
+
+          <div id="recommendationsGrid" class="recs-grid"></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Chart.js (local copy with CDN fallback) -->
+  <script src="{{ url_for('static', filename='js/chart.umd.min.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
