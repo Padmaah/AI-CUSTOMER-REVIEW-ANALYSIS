@@ -1,4 +1,4 @@
-# DIGITIFYU – AI CUSTOMER REVIEW ANALYZER
+# PATTENIZER – AI CUSTOMER REVIEW ANALYZER
 
 A modern, full-stack SaaS web application built with **HTML5, CSS3, Vanilla JavaScript, Chart.js, Python, Flask, Pandas, OpenPyXL, and VADER Sentiment Analysis** to analyze customer reviews from CSV and Excel files without any paid APIs or external keys.
 

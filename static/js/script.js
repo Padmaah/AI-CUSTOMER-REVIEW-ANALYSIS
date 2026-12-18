@@ -1,7 +1,7 @@
 /**
  * script.js
  * ---------
- * Frontend controller for DIGITIFYU – AI CUSTOMER REVIEW ANALYZER.
+ * Frontend controller for PATTENIZER – AI CUSTOMER REVIEW ANALYZER.
  * Manages navigation, file validation/upload, Flask JSON API communication,
  * Chart.js visualizations, review search/filtering, and CSV/Excel exports.
  */

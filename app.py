@@ -1,7 +1,7 @@
 """
 app.py
 ------
-Flask web server and REST API for DIGITIFYU – AI CUSTOMER REVIEW ANALYZER.
+Flask web server and REST API for PATTENIZER – AI CUSTOMER REVIEW ANALYZER.
 Handles file uploads, column detection, VADER sentiment analysis,
 customer insights, evidence-based recommendations, and CSV/Excel exports.
 """
@@ -130,7 +130,7 @@ def health_check():
     """Simple health endpoint for local checks and Render monitoring."""
     return jsonify({
         "status": "ok",
-        "application": "DIGITIFYU – AI CUSTOMER REVIEW ANALYZER",
+        "application": "PATTENIZER – AI CUSTOMER REVIEW ANALYZER",
     })
 
 
@@ -143,7 +143,7 @@ def download_sample():
         SAMPLE_FILE_PATH,
         mimetype="text/csv",
         as_attachment=True,
-        download_name="digitifyu_sample_reviews.csv",
+        download_name="pattenizer_sample_reviews.csv",
     )
 
 
