@@ -1,0 +1,221 @@
+﻿review_id,date,customer_name,service_category,rating,review_text
+HSP-1001,2026-10-21,Anitha Raj,Doctors,5,Dr. Sundaram explained the diagnosis very patiently and clearly. Excellent clinical care and reassurance.
+HSP-1002,2026-11-01,Soundarya V,Doctors,5,Best cardiologist consultation I have experienced. The doctor listened carefully and answered every question.
+HSP-1003,2026-12-09,Revathi Bala,Nursing,5,"Nurses in the third floor ward were kind, attentive, and checked on my mother every hour."
+HSP-1004,2026-10-08,Prakash Mani,Cleanliness,5,"Very clean hospital corridors, hygienic washrooms, and well-maintained waiting rooms."
+HSP-1005,2026-11-24,Anitha Raj,Pharmacy,5,Pharmacy stocked every prescribed tablet and the pharmacist explained the dosage clearly.
+HSP-1006,2026-12-22,Soundarya V,Lab Reports,5,Blood test and X-ray reports arrived quickly on WhatsApp. Super smooth diagnostic experience!
+HSP-1007,2026-10-29,Nithya Shree,Reception,5,Helpful and polite reception staff guided us straight through admission without confusion.
+HSP-1008,2026-11-03,Saravanan P,Appointment,5,Online appointment booking worked on time with zero wait during my morning checkup.
+HSP-1009,2026-12-14,Divya Ramesh,Emergency,5,Emergency team acted immediately and stabilized my father calmly. Deeply grateful to the nurses and doctors.
+HSP-1010,2026-10-01,Senthil Kumar,Waiting Time,1,Terrible waiting time of over two hours even after booking a confirmed appointment slot.
+HSP-1011,2026-11-07,Revathi Bala,Billing,1,Awful hidden charges on the discharge bill and billing counter staff gave confusing explanations.
+HSP-1012,2026-12-17,Janani Murugan,Pharmacy,2,Pharmacy counter was horribly slow and two prescribed medicines were out of stock.
+HSP-1013,2026-10-01,Nithya Shree,Cleanliness,2,Washrooms near the ground floor reception were dirty and unhygienic with poor ventilation.
+HSP-1014,2026-11-07,Raghavan K,Parking,2,No parking space available during peak hours and traffic at the entrance was chaotic.
+HSP-1015,2026-12-21,Raghavan K,Lab Reports,2,Blood test report was delayed by a full day with no SMS update or callback.
+HSP-1016,2026-10-18,Kavitha Selvam,Reception,1,Rude reception staff ignored our questions and shouted when we asked about the token number.
+HSP-1017,2026-11-08,Manoj Prabhu,Waiting Time,2,Long queue at the scan desk and the MRI appointment kept getting delayed without apology.
+HSP-1018,2026-12-19,Aravind Krishnan,Nursing,2,Night shift nurse took nearly 40 minutes to respond to the bedside bell in the ward.
+HSP-1019,2026-10-26,Karthik Subramanian,Billing,2,Overpriced consultation fees compared to nearby clinics and refund for cancelled test took a week.
+HSP-1020,2026-11-25,Lakshmi Narayanan,Doctors,4,"The doctor was very caring and explained the treatment clearly, but the waiting time was over 90 minutes."
+HSP-1021,2026-12-23,Kavitha Selvam,Nursing,3,"Nurses were super polite and helpful during recovery, however the discharge billing process was slow and messy."
+HSP-1022,2026-10-11,Aravind Krishnan,Pharmacy,3,"Medicines were genuine and well labeled, although the pharmacy queue was frustratingly long."
+HSP-1023,2026-11-05,Vigneshwaran S,Cleanliness,4,"Ward rooms were clean and comfortable, except the parking area outside was overcrowded."
+HSP-1024,2026-12-11,Anitha Raj,Lab Reports,3,"Lab technician collected the blood sample painlessly, but the final report arrived late without updates."
+HSP-1025,2026-10-03,Deepak Venkat,Reception,3,"Doctor consultation was excellent and thorough, yet reception staff were impatient and rude."
+HSP-1026,2026-11-04,Meenakshi Sundaram,Doctors,5,"Doctor romba nalla paathanga, porumaiya ella doubts-um explain pannanga. Romba santhosham!"
+HSP-1027,2026-12-12,Janani Murugan,Nursing,5,Nurse akka ellam romba friendly and caring aa irundhanga. Hospital service sema super.
+HSP-1028,2026-10-09,Divya Ramesh,Cleanliness,5,Hospital romba clean and neat aa irukku. Waiting room sutham aa irundhuchu.
+HSP-1029,2026-11-24,Manoj Prabhu,Waiting Time,1,"Waiting time romba neram aachu, token number solla kooda reception la response illa. Romba kaduppu."
+HSP-1030,2026-12-18,Anitha Raj,Billing,1,"Billing romba costly, extra charges pottu confuse pannanga. Worth illa."
+HSP-1031,2026-10-30,Deepak Venkat,Pharmacy,2,"Pharmacy la medicine kedaikala, romba late aagudhu. Staff response sari illa."
+HSP-1032,2026-11-03,Nithya Shree,Cleanliness,2,"Washroom romba dirty aa irundhuchu, sutham illa. Konjam maintain panna nalla irukum."
+HSP-1033,2026-12-10,Balaji Iyer,Doctors,4,"Doctor romba nalla treat pannanga, aana waiting time romba neram aachu."
+HSP-1034,2026-10-20,Meenakshi Sundaram,Nursing,3,"Nurse care super aa irundhuchu, aana billing counter romba slow and confusing."
+HSP-1035,2026-11-19,Vigneshwaran S,Appointment,4,"Checkup nalla irundhuchu, aana parking kedaikala romba kashtam."
+HSP-1036,2026-12-23,Senthil Kumar,Lab Reports,3,"Lab staff friendly, aana blood test report vara romba delay aachu."
+HSP-1037,2026-10-02,Shalini Devi,Doctors,5,டாக்டர் மிகவும் பொறுமையாகவும் தெளிவாகவும் சிகிச்சை அளித்தார். ரொம்ப நன்றி.
+HSP-1038,2026-11-08,Dinesh Natarajan,Nursing,5,செவிலியர்கள் மிக அன்பாகவும் கவனமாகவும் பார்த்துக்கொண்டார்கள். அருமையான சேவை.
+HSP-1039,2026-12-10,Senthil Kumar,Cleanliness,5,மருத்துவமனை மிகவும் சுத்தமாக இருந்தது. வார்டு பராமரிப்பு சிறப்பு.
+HSP-1040,2026-10-28,Revathi Bala,Waiting Time,1,காத்திருப்பு நேரம் மிகவும் அதிகம். ரொம்ப நேரம் காத்திருக்க வேண்டி இருந்தது.
+HSP-1041,2026-11-28,Anitha Raj,Billing,2,"கட்டணம் மிகவும் அதிகம், பில்லில் கூடுதல் கட்டணம் இருந்தது. சரியில்லை."
+HSP-1042,2026-12-13,Aravind Krishnan,Cleanliness,2,கழிவறை சுத்தமாக இல்லை. பராமரிப்பு மோசம்.
+HSP-1043,2026-10-15,Balaji Iyer,Doctors,4,"மருத்துவர் நல்லா பார்த்தாங்க, ஆனால் காத்திருப்பு நேரம் ரொம்ப தாமதம்."
+HSP-1044,2026-11-27,Meenakshi Sundaram,Lab Reports,3,"பரிசோதனை விரைவாக நடந்தது, ஆனால் ரிப்போர்ட் வர தாமதமாகியது."
+HSP-1045,2026-12-06,Meenakshi Sundaram,Reception,4,"Hospital மிக சுத்தமாக உள்ளது, doctor கவனிப்பும் சூப்பர், but parking வசதி இல்லை."
+HSP-1046,2026-10-12,Vigneshwaran S,Appointment,3,Visited the clinic on Tuesday morning for a routine general physician consultation.
+HSP-1047,2026-11-22,Aravind Krishnan,Lab Reports,3,Blood sample collection counter is located beside the ground floor pharmacy.
+HSP-1048,2026-12-23,Shalini Devi,Billing,3,Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests.
+HSP-1049,2026-10-21,Senthil Kumar,General,3,Ok
+HSP-1050,2026-11-20,Balaji Iyer,General,3,Fine
+HSP-1051,2026-12-06,Nithya Shree,Waiting Time,2,"Great, another two hour delay even with a confirmed appointment!"
+HSP-1052,2026-10-24,Revathi Bala,Reception,1,"Wow so fast, took only 3 hours to get a single pharmacy bill."
+HSP-1053,2026-11-06,Manoj Prabhu,Billing,2,"Thanks for nothing, still waiting for my refund receipt."
+HSP-1054,2026-12-13,Aravind Krishnan,General,4,🙂🙂👍
+HSP-1055,2026-10-30,Balaji Iyer,General,1,???
+HSP-1056,2026-11-23,Nithya Shree,Doctors,5,"Worst billing experience and terrible waiting time, completely frustrated."
+HSP-1057,2026-12-08,Shalini Devi,Pharmacy,1,"Very polite staff and super clean pharmacy, everything worked smoothly."
+HSP-1058,2026-10-11,Dinesh Natarajan,General,3,Parava illa
+HSP-1059,2026-12-03,Vigneshwaran S,Lab Reports,2,Blood test report was delayed by a full day with no SMS update or callback. Shared with family as well.
+HSP-1060,2026-12-21,Gayathri Mohan,Doctors,5,Brought my parents — டாக்டர் மிகவும் பொறுமையாகவும் தெளிவாகவும் சிகிச்சை அளித்தார். ரொம்ப நன்றி. Appreciate the transparency.
+HSP-1061,2026-11-09,Prakash Mani,Cleanliness,2,Second checkup: கழிவறை சுத்தமாக இல்லை. பராமரிப்பு மோசம். Hoping this improves next month.
+HSP-1062,2026-10-29,Saravanan P,Lab Reports,3,"Evening slot: Lab staff friendly, aana blood test report vara romba delay aachu. Checked at Anna Nagar wing."
+HSP-1063,2026-11-03,Dinesh Natarajan,Lab Reports,2,Weekend appointment: Blood test report was delayed by a full day with no SMS update or callback. Visited Block B.
+HSP-1064,2026-10-26,Shalini Devi,Appointment,5,Weekend appointment: Online appointment booking worked on time with zero wait during my morning checkup. Hoping this improves next month.
+HSP-1065,2026-11-15,Harishankar R,Pharmacy,5,First visit here. Pharmacy stocked every prescribed tablet and the pharmacist explained the dosage clearly. Checked at Anna Nagar wing.
+HSP-1066,2026-10-22,Nithya Shree,Lab Reports,3,"Lab staff friendly, aana blood test report vara romba delay aachu. Will keep this in mind."
+HSP-1067,2026-10-17,Anitha Raj,Lab Reports,3,Evening slot: Blood sample collection counter is located beside the ground floor pharmacy. Hoping this improves next month.
+HSP-1068,2026-12-12,Dinesh Natarajan,Doctors,4,"Follow-up visit: The doctor was very caring and explained the treatment clearly, but the waiting time was over 90 minutes. Hoping this improves next month."
+HSP-1069,2026-12-01,Anitha Raj,Doctors,5,Brought my parents — Dr. Sundaram explained the diagnosis very patiently and clearly. Excellent clinical care and reassurance. Visited Block B.
+HSP-1070,2026-12-03,Dinesh Natarajan,Lab Reports,5,Morning visit: Blood test and X-ray reports arrived quickly on WhatsApp. Super smooth diagnostic experience! Visited Block B.
+HSP-1071,2026-11-06,Aravind Krishnan,Emergency,5,Weekend appointment: Emergency team acted immediately and stabilized my father calmly. Deeply grateful to the nurses and doctors. Visited Block B.
+HSP-1072,2026-11-25,Soundarya V,Cleanliness,5,First visit here. மருத்துவமனை மிகவும் சுத்தமாக இருந்தது. வார்டு பராமரிப்பு சிறப்பு. Appreciate the transparency.
+HSP-1073,2026-12-22,Balaji Iyer,Appointment,3,Evening slot: Visited the clinic on Tuesday morning for a routine general physician consultation. Checked at Anna Nagar wing.
+HSP-1074,2026-10-01,Senthil Kumar,Lab Reports,3,"Follow-up visit: Lab staff friendly, aana blood test report vara romba delay aachu. Appreciate the transparency."
+HSP-1075,2026-12-02,Suresh Babu,Cleanliness,5,"Follow-up visit: Very clean hospital corridors, hygienic washrooms, and well-maintained waiting rooms. Will keep this in mind."
+HSP-1076,2026-10-07,Nithya Shree,Reception,1,Evening slot: Rude reception staff ignored our questions and shouted when we asked about the token number. Visited Block B.
+HSP-1077,2026-10-26,Gayathri Mohan,Pharmacy,1,"Second checkup: Very polite staff and super clean pharmacy, everything worked smoothly. Appreciate the transparency."
+HSP-1078,2026-12-12,Kavitha Selvam,Cleanliness,2,Morning visit: Washrooms near the ground floor reception were dirty and unhygienic with poor ventilation. Will keep this in mind.
+HSP-1079,2026-10-02,Balaji Iyer,Pharmacy,5,Second checkup: Pharmacy stocked every prescribed tablet and the pharmacist explained the dosage clearly. Will keep this in mind.
+HSP-1080,2026-10-14,Gayathri Mohan,Lab Reports,5,Follow-up visit: Blood test and X-ray reports arrived quickly on WhatsApp. Super smooth diagnostic experience! Hoping this improves next month.
+HSP-1081,2026-10-10,Kavitha Selvam,Reception,3,"Evening slot: Doctor consultation was excellent and thorough, yet reception staff were impatient and rude. Visited Block B."
+HSP-1082,2026-12-07,Priya Dharshini,Lab Reports,3,Second checkup: Blood sample collection counter is located beside the ground floor pharmacy. Hoping this improves next month.
+HSP-1083,2026-10-02,Divya Ramesh,Cleanliness,5,"Very clean hospital corridors, hygienic washrooms, and well-maintained waiting rooms. Shared with family as well."
+HSP-1084,2026-11-03,Lakshmi Narayanan,Doctors,4,"Weekend appointment: Doctor romba nalla treat pannanga, aana waiting time romba neram aachu."
+HSP-1085,2026-10-04,Saravanan P,Pharmacy,5,Follow-up visit: Pharmacy stocked every prescribed tablet and the pharmacist explained the dosage clearly. Checked at Anna Nagar wing.
+HSP-1086,2026-10-14,Shalini Devi,Cleanliness,5,மருத்துவமனை மிகவும் சுத்தமாக இருந்தது. வார்டு பராமரிப்பு சிறப்பு. Will keep this in mind.
+HSP-1087,2026-11-07,Shalini Devi,Nursing,3,"Brought my parents — Nurse care super aa irundhuchu, aana billing counter romba slow and confusing. Please look into this."
+HSP-1088,2026-11-01,Manoj Prabhu,Billing,1,"Brought my parents — Billing romba costly, extra charges pottu confuse pannanga. Worth illa. Will keep this in mind."
+HSP-1089,2026-11-17,Aravind Krishnan,Doctors,5,Morning visit: டாக்டர் மிகவும் பொறுமையாகவும் தெளிவாகவும் சிகிச்சை அளித்தார். ரொம்ப நன்றி. Will keep this in mind.
+HSP-1090,2026-10-12,Priya Dharshini,Cleanliness,4,"Morning visit: Ward rooms were clean and comfortable, except the parking area outside was overcrowded. Appreciate the transparency."
+HSP-1091,2026-11-04,Prakash Mani,Doctors,4,"The doctor was very caring and explained the treatment clearly, but the waiting time was over 90 minutes. Please look into this."
+HSP-1092,2026-10-09,Priya Dharshini,Pharmacy,1,"Morning visit: Very polite staff and super clean pharmacy, everything worked smoothly. Hoping this improves next month."
+HSP-1093,2026-11-22,Balaji Iyer,Appointment,3,Brought my parents — Visited the clinic on Tuesday morning for a routine general physician consultation. Appreciate the transparency.
+HSP-1094,2026-12-02,Senthil Kumar,Doctors,4,"Second checkup: Doctor romba nalla treat pannanga, aana waiting time romba neram aachu. Please look into this."
+HSP-1095,2026-10-21,Aravind Krishnan,Doctors,5,Brought my parents — Dr. Sundaram explained the diagnosis very patiently and clearly. Excellent clinical care and reassurance. Hoping this improves next month.
+HSP-1096,2026-10-04,Senthil Kumar,Waiting Time,1,"First visit here. Waiting time romba neram aachu, token number solla kooda reception la response illa. Romba kaduppu."
+HSP-1097,2026-12-12,Saravanan P,Reception,4,"Weekend appointment: Hospital மிக சுத்தமாக உள்ளது, doctor கவனிப்பும் சூப்பர், but parking வசதி இல்லை."
+HSP-1098,2026-10-20,Soundarya V,Reception,5,Brought my parents — Helpful and polite reception staff guided us straight through admission without confusion. Checked at Anna Nagar wing.
+HSP-1099,2026-10-29,Kavitha Selvam,Reception,1,Weekend appointment: Rude reception staff ignored our questions and shouted when we asked about the token number. Hoping this improves next month.
+HSP-1100,2026-10-26,Shalini Devi,Billing,3,Brought my parents — Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests. Checked at Anna Nagar wing.
+HSP-1101,2026-12-08,Vigneshwaran S,Reception,3,"Doctor consultation was excellent and thorough, yet reception staff were impatient and rude. Visited Block B."
+HSP-1102,2026-12-08,Revathi Bala,Billing,1,"Brought my parents — Billing romba costly, extra charges pottu confuse pannanga. Worth illa. Please look into this."
+HSP-1103,2026-10-09,Senthil Kumar,Cleanliness,2,First visit here. Washrooms near the ground floor reception were dirty and unhygienic with poor ventilation. Shared with family as well.
+HSP-1104,2026-12-18,Suresh Babu,Nursing,2,Brought my parents — Night shift nurse took nearly 40 minutes to respond to the bedside bell in the ward. Checked at Anna Nagar wing.
+HSP-1105,2026-12-19,Aravind Krishnan,Appointment,5,Evening slot: Online appointment booking worked on time with zero wait during my morning checkup. Hoping this improves next month.
+HSP-1106,2026-10-24,Suresh Babu,Cleanliness,5,First visit here. மருத்துவமனை மிகவும் சுத்தமாக இருந்தது. வார்டு பராமரிப்பு சிறப்பு. Shared with family as well.
+HSP-1107,2026-11-07,Aravind Krishnan,Doctors,4,"Morning visit: Doctor romba nalla treat pannanga, aana waiting time romba neram aachu. Checked at Anna Nagar wing."
+HSP-1108,2026-10-12,Kavitha Selvam,Cleanliness,5,Hospital romba clean and neat aa irukku. Waiting room sutham aa irundhuchu. Appreciate the transparency.
+HSP-1109,2026-10-22,Anitha Raj,Doctors,4,"Brought my parents — மருத்துவர் நல்லா பார்த்தாங்க, ஆனால் காத்திருப்பு நேரம் ரொம்ப தாமதம். Shared with family as well."
+HSP-1110,2026-12-11,Deepak Venkat,Doctors,4,"Evening slot: The doctor was very caring and explained the treatment clearly, but the waiting time was over 90 minutes. Checked at Anna Nagar wing."
+HSP-1111,2026-12-14,Shalini Devi,Lab Reports,3,"Weekend appointment: Lab staff friendly, aana blood test report vara romba delay aachu. Appreciate the transparency."
+HSP-1112,2026-12-13,Nithya Shree,Lab Reports,3,"Weekend appointment: பரிசோதனை விரைவாக நடந்தது, ஆனால் ரிப்போர்ட் வர தாமதமாகியது. Please look into this."
+HSP-1113,2026-12-14,Saravanan P,Doctors,4,"Evening slot: The doctor was very caring and explained the treatment clearly, but the waiting time was over 90 minutes. Appreciate the transparency."
+HSP-1114,2026-11-15,Shalini Devi,Nursing,3,"Second checkup: Nurses were super polite and helpful during recovery, however the discharge billing process was slow and messy. Visited Block B."
+HSP-1115,2026-10-10,Harishankar R,Pharmacy,2,"Weekend appointment: Pharmacy la medicine kedaikala, romba late aagudhu. Staff response sari illa. Will keep this in mind."
+HSP-1116,2026-12-08,Shalini Devi,Waiting Time,1,Brought my parents — காத்திருப்பு நேரம் மிகவும் அதிகம். ரொம்ப நேரம் காத்திருக்க வேண்டி இருந்தது. Will keep this in mind.
+HSP-1117,2026-11-01,Divya Ramesh,Reception,1,"Follow-up visit: Wow so fast, took only 3 hours to get a single pharmacy bill. Hoping this improves next month."
+HSP-1118,2026-10-14,Balaji Iyer,Pharmacy,2,"Morning visit: Pharmacy la medicine kedaikala, romba late aagudhu. Staff response sari illa. Visited Block B."
+HSP-1119,2026-11-13,Revathi Bala,Appointment,3,First visit here. Visited the clinic on Tuesday morning for a routine general physician consultation. Visited Block B.
+HSP-1120,2026-10-25,Kavitha Selvam,Reception,4,"Hospital மிக சுத்தமாக உள்ளது, doctor கவனிப்பும் சூப்பர், but parking வசதி இல்லை. Will keep this in mind."
+HSP-1121,2026-10-18,Revathi Bala,Reception,1,"Second checkup: Wow so fast, took only 3 hours to get a single pharmacy bill."
+HSP-1122,2026-12-15,Shalini Devi,Appointment,5,Second checkup: Online appointment booking worked on time with zero wait during my morning checkup. Hoping this improves next month.
+HSP-1123,2026-11-20,Soundarya V,Lab Reports,3,"Brought my parents — Lab staff friendly, aana blood test report vara romba delay aachu. Visited Block B."
+HSP-1124,2026-12-24,Gayathri Mohan,Cleanliness,5,Second checkup: Hospital romba clean and neat aa irukku. Waiting room sutham aa irundhuchu. Hoping this improves next month.
+HSP-1125,2026-10-21,Revathi Bala,Billing,2,"Evening slot: கட்டணம் மிகவும் அதிகம், பில்லில் கூடுதல் கட்டணம் இருந்தது. சரியில்லை. Visited Block B."
+HSP-1126,2026-10-09,Suresh Babu,Pharmacy,5,Evening slot: Pharmacy stocked every prescribed tablet and the pharmacist explained the dosage clearly. Appreciate the transparency.
+HSP-1127,2026-11-14,Kavitha Selvam,Waiting Time,1,Follow-up visit: Terrible waiting time of over two hours even after booking a confirmed appointment slot. Will keep this in mind.
+HSP-1128,2026-11-07,Kavitha Selvam,Billing,1,"First visit here. Billing romba costly, extra charges pottu confuse pannanga. Worth illa."
+HSP-1129,2026-11-12,Priya Dharshini,Reception,4,"Hospital மிக சுத்தமாக உள்ளது, doctor கவனிப்பும் சூப்பர், but parking வசதி இல்லை. Checked at Anna Nagar wing."
+HSP-1130,2026-11-08,Aravind Krishnan,Billing,3,Follow-up visit: Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests. Visited Block B.
+HSP-1131,2026-11-26,Deepak Venkat,Doctors,5,First visit here. Best cardiologist consultation I have experienced. The doctor listened carefully and answered every question. Shared with family as well.
+HSP-1132,2026-11-22,Karthik Subramanian,Emergency,5,Emergency team acted immediately and stabilized my father calmly. Deeply grateful to the nurses and doctors. Checked at Anna Nagar wing.
+HSP-1133,2026-10-06,Divya Ramesh,Cleanliness,5,Weekend appointment: Hospital romba clean and neat aa irukku. Waiting room sutham aa irundhuchu. Visited Block B.
+HSP-1134,2026-10-11,Suresh Babu,Nursing,3,"Follow-up visit: Nurses were super polite and helpful during recovery, however the discharge billing process was slow and messy. Visited Block B."
+HSP-1135,2026-12-09,Senthil Kumar,Reception,3,"Evening slot: Doctor consultation was excellent and thorough, yet reception staff were impatient and rude. Checked at Anna Nagar wing."
+HSP-1136,2026-11-08,Balaji Iyer,Billing,3,Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests. Shared with family as well.
+HSP-1137,2026-11-25,Meenakshi Sundaram,Appointment,5,Follow-up visit: Online appointment booking worked on time with zero wait during my morning checkup. Visited Block B.
+HSP-1138,2026-10-31,Priya Dharshini,Cleanliness,5,Morning visit: மருத்துவமனை மிகவும் சுத்தமாக இருந்தது. வார்டு பராமரிப்பு சிறப்பு. Hoping this improves next month.
+HSP-1139,2026-10-13,Raghavan K,Doctors,5,Evening slot: Best cardiologist consultation I have experienced. The doctor listened carefully and answered every question. Checked at Anna Nagar wing.
+HSP-1140,2026-10-23,Dinesh Natarajan,Nursing,5,Follow-up visit: செவிலியர்கள் மிக அன்பாகவும் கவனமாகவும் பார்த்துக்கொண்டார்கள். அருமையான சேவை. Will keep this in mind.
+HSP-1141,2026-11-12,Nithya Shree,Lab Reports,3,"Morning visit: பரிசோதனை விரைவாக நடந்தது, ஆனால் ரிப்போர்ட் வர தாமதமாகியது."
+HSP-1142,2026-11-01,Kavitha Selvam,Lab Reports,3,"Morning visit: Lab technician collected the blood sample painlessly, but the final report arrived late without updates. Shared with family as well."
+HSP-1143,2026-12-21,Manoj Prabhu,Reception,5,First visit here. Helpful and polite reception staff guided us straight through admission without confusion. Shared with family as well.
+HSP-1144,2026-12-20,Nithya Shree,Cleanliness,5,Weekend appointment: Hospital romba clean and neat aa irukku. Waiting room sutham aa irundhuchu. Please look into this.
+HSP-1145,2026-10-08,Dinesh Natarajan,Lab Reports,5,Evening slot: Blood test and X-ray reports arrived quickly on WhatsApp. Super smooth diagnostic experience! Visited Block B.
+HSP-1146,2026-11-01,Gayathri Mohan,Waiting Time,1,First visit here. காத்திருப்பு நேரம் மிகவும் அதிகம். ரொம்ப நேரம் காத்திருக்க வேண்டி இருந்தது. Shared with family as well.
+HSP-1147,2026-12-09,Suresh Babu,Pharmacy,2,Second checkup: Pharmacy counter was horribly slow and two prescribed medicines were out of stock. Appreciate the transparency.
+HSP-1148,2026-10-17,Vigneshwaran S,Cleanliness,5,Evening slot: மருத்துவமனை மிகவும் சுத்தமாக இருந்தது. வார்டு பராமரிப்பு சிறப்பு.
+HSP-1149,2026-10-18,Dinesh Natarajan,Lab Reports,3,First visit here. Blood sample collection counter is located beside the ground floor pharmacy. Visited Block B.
+HSP-1150,2026-10-26,Karthik Subramanian,Pharmacy,2,"Second checkup: Pharmacy la medicine kedaikala, romba late aagudhu. Staff response sari illa. Visited Block B."
+HSP-1151,2026-10-10,Shalini Devi,Lab Reports,2,First visit here. Blood test report was delayed by a full day with no SMS update or callback. Appreciate the transparency.
+HSP-1152,2026-11-24,Nithya Shree,Pharmacy,2,"Brought my parents — Pharmacy la medicine kedaikala, romba late aagudhu. Staff response sari illa. Checked at Anna Nagar wing."
+HSP-1153,2026-10-04,Soundarya V,Lab Reports,3,Follow-up visit: Blood sample collection counter is located beside the ground floor pharmacy. Shared with family as well.
+HSP-1154,2026-11-10,Revathi Bala,Billing,2,Morning visit: Overpriced consultation fees compared to nearby clinics and refund for cancelled test took a week. Appreciate the transparency.
+HSP-1155,2026-12-21,Dinesh Natarajan,Lab Reports,3,"Evening slot: Lab staff friendly, aana blood test report vara romba delay aachu. Hoping this improves next month."
+HSP-1156,2026-11-15,Suresh Babu,Doctors,5,"Worst billing experience and terrible waiting time, completely frustrated. Please look into this."
+HSP-1157,2026-10-04,Senthil Kumar,Cleanliness,5,"Evening slot: Very clean hospital corridors, hygienic washrooms, and well-maintained waiting rooms. Visited Block B."
+HSP-1158,2026-12-15,Manoj Prabhu,Cleanliness,5,Follow-up visit: மருத்துவமனை மிகவும் சுத்தமாக இருந்தது. வார்டு பராமரிப்பு சிறப்பு. Checked at Anna Nagar wing.
+HSP-1159,2026-10-19,Janani Murugan,Nursing,5,First visit here. செவிலியர்கள் மிக அன்பாகவும் கவனமாகவும் பார்த்துக்கொண்டார்கள். அருமையான சேவை. Please look into this.
+HSP-1160,2026-10-21,Vigneshwaran S,Billing,3,Morning visit: Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests. Appreciate the transparency.
+HSP-1161,2026-10-06,Nithya Shree,Lab Reports,5,Weekend appointment: Blood test and X-ray reports arrived quickly on WhatsApp. Super smooth diagnostic experience! Appreciate the transparency.
+HSP-1162,2026-10-23,Janani Murugan,Doctors,5,First visit here. Dr. Sundaram explained the diagnosis very patiently and clearly. Excellent clinical care and reassurance. Visited Block B.
+HSP-1163,2026-11-23,Manoj Prabhu,Nursing,5,"Follow-up visit: Nurses in the third floor ward were kind, attentive, and checked on my mother every hour. Please look into this."
+HSP-1164,2026-10-14,Anitha Raj,Lab Reports,2,Evening slot: Blood test report was delayed by a full day with no SMS update or callback. Appreciate the transparency.
+HSP-1165,2026-11-27,Prakash Mani,Cleanliness,2,Weekend appointment: கழிவறை சுத்தமாக இல்லை. பராமரிப்பு மோசம். Please look into this.
+HSP-1166,2026-10-15,Anitha Raj,Billing,1,Evening slot: Awful hidden charges on the discharge bill and billing counter staff gave confusing explanations. Please look into this.
+HSP-1167,2026-11-16,Manoj Prabhu,Doctors,4,"First visit here. The doctor was very caring and explained the treatment clearly, but the waiting time was over 90 minutes. Please look into this."
+HSP-1168,2026-10-20,Aravind Krishnan,Nursing,5,"First visit here. Nurses in the third floor ward were kind, attentive, and checked on my mother every hour. Shared with family as well."
+HSP-1169,2026-10-19,Divya Ramesh,Lab Reports,2,Blood test report was delayed by a full day with no SMS update or callback. Please look into this.
+HSP-1170,2026-12-06,Saravanan P,Pharmacy,2,Second checkup: Pharmacy counter was horribly slow and two prescribed medicines were out of stock. Visited Block B.
+HSP-1171,2026-11-16,Meenakshi Sundaram,Billing,2,"Second checkup: Thanks for nothing, still waiting for my refund receipt. Will keep this in mind."
+HSP-1172,2026-11-11,Kavitha Selvam,Nursing,3,"Morning visit: Nurses were super polite and helpful during recovery, however the discharge billing process was slow and messy. Hoping this improves next month."
+HSP-1173,2026-12-11,Aravind Krishnan,Billing,2,First visit here. Overpriced consultation fees compared to nearby clinics and refund for cancelled test took a week.
+HSP-1174,2026-10-25,Divya Ramesh,Lab Reports,3,"Second checkup: Lab technician collected the blood sample painlessly, but the final report arrived late without updates. Visited Block B."
+HSP-1175,2026-10-15,Raghavan K,Lab Reports,3,"Weekend appointment: Lab staff friendly, aana blood test report vara romba delay aachu. Please look into this."
+HSP-1176,2026-10-27,Anitha Raj,Nursing,5,Morning visit: Nurse akka ellam romba friendly and caring aa irundhanga. Hospital service sema super. Appreciate the transparency.
+HSP-1177,2026-11-10,Harishankar R,Appointment,5,Weekend appointment: Online appointment booking worked on time with zero wait during my morning checkup. Visited Block B.
+HSP-1178,2026-12-08,Manoj Prabhu,Nursing,5,Second checkup: Nurse akka ellam romba friendly and caring aa irundhanga. Hospital service sema super. Visited Block B.
+HSP-1179,2026-11-28,Senthil Kumar,Reception,3,"Follow-up visit: Doctor consultation was excellent and thorough, yet reception staff were impatient and rude. Hoping this improves next month."
+HSP-1180,2026-10-30,Harishankar R,Waiting Time,2,"First visit here. Great, another two hour delay even with a confirmed appointment! Shared with family as well."
+HSP-1181,2026-10-27,Saravanan P,Doctors,5,Evening slot: Dr. Sundaram explained the diagnosis very patiently and clearly. Excellent clinical care and reassurance. Please look into this.
+HSP-1182,2026-11-30,Suresh Babu,Pharmacy,3,"First visit here. Medicines were genuine and well labeled, although the pharmacy queue was frustratingly long. Visited Block B."
+HSP-1183,2026-12-08,Dinesh Natarajan,Reception,4,"Follow-up visit: Hospital மிக சுத்தமாக உள்ளது, doctor கவனிப்பும் சூப்பர், but parking வசதி இல்லை. Checked at Anna Nagar wing."
+HSP-1184,2026-11-13,Shalini Devi,Nursing,3,"Second checkup: Nurses were super polite and helpful during recovery, however the discharge billing process was slow and messy. Checked at Anna Nagar wing."
+HSP-1185,2026-12-05,Harishankar R,Cleanliness,2,Weekend appointment: கழிவறை சுத்தமாக இல்லை. பராமரிப்பு மோசம். Visited Block B.
+HSP-1186,2026-12-04,Harishankar R,Pharmacy,3,"Morning visit: Medicines were genuine and well labeled, although the pharmacy queue was frustratingly long. Visited Block B."
+HSP-1187,2026-12-21,Prakash Mani,Doctors,5,Weekend appointment: Dr. Sundaram explained the diagnosis very patiently and clearly. Excellent clinical care and reassurance. Checked at Anna Nagar wing.
+HSP-1188,2026-10-20,Raghavan K,Waiting Time,2,"Evening slot: Great, another two hour delay even with a confirmed appointment! Shared with family as well."
+HSP-1189,2026-11-21,Raghavan K,Lab Reports,5,Brought my parents — Blood test and X-ray reports arrived quickly on WhatsApp. Super smooth diagnostic experience! Checked at Anna Nagar wing.
+HSP-1190,2026-12-04,Dinesh Natarajan,Billing,2,Follow-up visit: Overpriced consultation fees compared to nearby clinics and refund for cancelled test took a week. Will keep this in mind.
+HSP-1191,2026-10-26,Divya Ramesh,Doctors,5,Best cardiologist consultation I have experienced. The doctor listened carefully and answered every question. Shared with family as well.
+HSP-1192,2026-10-08,Harishankar R,Lab Reports,3,"First visit here. Lab technician collected the blood sample painlessly, but the final report arrived late without updates. Hoping this improves next month."
+HSP-1193,2026-11-06,Senthil Kumar,Lab Reports,3,"Weekend appointment: பரிசோதனை விரைவாக நடந்தது, ஆனால் ரிப்போர்ட் வர தாமதமாகியது. Hoping this improves next month."
+HSP-1194,2026-11-30,Saravanan P,Reception,3,"Follow-up visit: Doctor consultation was excellent and thorough, yet reception staff were impatient and rude. Visited Block B."
+HSP-1195,2026-10-09,Shalini Devi,Billing,1,"Evening slot: Billing romba costly, extra charges pottu confuse pannanga. Worth illa. Visited Block B."
+HSP-1196,2026-10-22,Nithya Shree,Reception,1,"Second checkup: Wow so fast, took only 3 hours to get a single pharmacy bill. Please look into this."
+HSP-1197,2026-10-21,Kavitha Selvam,Waiting Time,1,"Brought my parents — Waiting time romba neram aachu, token number solla kooda reception la response illa. Romba kaduppu. Please look into this."
+HSP-1198,2026-12-16,Anitha Raj,Billing,1,"Evening slot: Billing romba costly, extra charges pottu confuse pannanga. Worth illa. Appreciate the transparency."
+HSP-1199,2026-10-23,Priya Dharshini,Doctors,5,Brought my parents — டாக்டர் மிகவும் பொறுமையாகவும் தெளிவாகவும் சிகிச்சை அளித்தார். ரொம்ப நன்றி. Please look into this.
+HSP-1200,2026-12-08,Janani Murugan,Billing,3,Second checkup: Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests. Please look into this.
+HSP-1201,2026-12-24,Dinesh Natarajan,Lab Reports,2,Follow-up visit: Blood test report was delayed by a full day with no SMS update or callback. Please look into this.
+HSP-1202,2026-10-26,Manoj Prabhu,Reception,5,Helpful and polite reception staff guided us straight through admission without confusion. Please look into this.
+HSP-1203,2026-10-30,Priya Dharshini,Lab Reports,3,"Weekend appointment: Lab technician collected the blood sample painlessly, but the final report arrived late without updates. Will keep this in mind."
+HSP-1204,2026-11-09,Gayathri Mohan,Lab Reports,3,"Evening slot: Lab technician collected the blood sample painlessly, but the final report arrived late without updates. Hoping this improves next month."
+HSP-1205,2026-12-03,Prakash Mani,Billing,2,Brought my parents — Overpriced consultation fees compared to nearby clinics and refund for cancelled test took a week. Will keep this in mind.
+HSP-1206,2026-11-12,Shalini Devi,Waiting Time,2,Morning visit: Long queue at the scan desk and the MRI appointment kept getting delayed without apology. Visited Block B.
+HSP-1207,2026-10-21,Senthil Kumar,Doctors,5,Brought my parents — Best cardiologist consultation I have experienced. The doctor listened carefully and answered every question. Appreciate the transparency.
+HSP-1208,2026-11-04,Prakash Mani,Billing,1,"Evening slot: Billing romba costly, extra charges pottu confuse pannanga. Worth illa. Checked at Anna Nagar wing."
+HSP-1209,2026-10-04,Anitha Raj,Nursing,5,"Evening slot: Nurses in the third floor ward were kind, attentive, and checked on my mother every hour. Visited Block B."
+HSP-1210,2026-10-15,Meenakshi Sundaram,Appointment,4,"Weekend appointment: Checkup nalla irundhuchu, aana parking kedaikala romba kashtam. Checked at Anna Nagar wing."
+HSP-1211,2026-12-14,Balaji Iyer,Billing,3,First visit here. Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests. Hoping this improves next month.
+HSP-1212,2026-10-02,Raghavan K,Cleanliness,2,"First visit here. Washroom romba dirty aa irundhuchu, sutham illa. Konjam maintain panna nalla irukum. Please look into this."
+HSP-1213,2026-11-28,Meenakshi Sundaram,Waiting Time,1,"Second checkup: Waiting time romba neram aachu, token number solla kooda reception la response illa. Romba kaduppu. Appreciate the transparency."
+HSP-1214,2026-10-02,Deepak Venkat,Lab Reports,3,"Brought my parents — பரிசோதனை விரைவாக நடந்தது, ஆனால் ரிப்போர்ட் வர தாமதமாகியது. Shared with family as well."
+HSP-1215,2026-10-22,Vigneshwaran S,Appointment,5,Second checkup: Online appointment booking worked on time with zero wait during my morning checkup. Will keep this in mind.
+HSP-1216,2026-10-27,Dinesh Natarajan,Emergency,5,Follow-up visit: Emergency team acted immediately and stabilized my father calmly. Deeply grateful to the nurses and doctors. Will keep this in mind.
+HSP-1217,2026-11-18,Aravind Krishnan,Nursing,2,Weekend appointment: Night shift nurse took nearly 40 minutes to respond to the bedside bell in the ward. Hoping this improves next month.
+HSP-1218,2026-12-01,Meenakshi Sundaram,Appointment,5,Online appointment booking worked on time with zero wait during my morning checkup. Hoping this improves next month.
+HSP-1219,2026-10-24,Senthil Kumar,Billing,3,First visit here. Insurance desk operates from 9 AM to 6 PM on weekdays for cashless requests. Will keep this in mind.
+HSP-1220,2026-11-20,Divya Ramesh,Nursing,5,Morning visit: செவிலியர்கள் மிக அன்பாகவும் கவனமாகவும் பார்த்துக்கொண்டார்கள். அருமையான சேவை. Visited Block B.

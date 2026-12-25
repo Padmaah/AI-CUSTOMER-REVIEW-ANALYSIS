@@ -1,0 +1,211 @@
+﻿review_id,date,customer_name,service_category,rating,review_text
+EDU-1001,2026-10-24,Shalini Devi,Trainers,5,The Python trainer explained every concept clearly with real-world examples and patiently cleared doubts.
+EDU-1002,2026-11-17,Priya Dharshini,Placements,5,Mock interviews and resume clinics helped me land a junior developer job within three weeks of completing the batch!
+EDU-1003,2026-12-15,Balaji Iyer,Curriculum,5,Hands-on mini projects and updated syllabus made learning data analytics super engaging and practical.
+EDU-1004,2026-10-31,Karthik Subramanian,Classrooms,5,"Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable."
+EDU-1005,2026-11-02,Gayathri Mohan,Mentors,5,Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews.
+EDU-1006,2026-12-13,Kavitha Selvam,LMS & Notes,5,Recorded sessions and downloadable notes in the portal were really helpful for weekend revision.
+EDU-1007,2026-10-22,Anitha Raj,Support,5,Batch coordinator responded quickly on WhatsApp whenever we needed schedule updates.
+EDU-1008,2026-11-16,Raghavan K,Placements,1,Terrible placement support after course completion. Zero interview calls and no follow-up from HR team.
+EDU-1009,2026-12-15,Senthil Kumar,Fees & Billing,1,Course fees are overpriced with hidden certification charges revealed only at the end.
+EDU-1010,2026-10-29,Senthil Kumar,Trainers,2,Trainer rushed through important SQL modules and ignored student doubts during class.
+EDU-1011,2026-11-11,Janani Murugan,Classrooms,2,Classroom Wi-Fi kept disconnecting and the projector failed twice during live coding labs.
+EDU-1012,2026-12-05,Senthil Kumar,Batch Timing,2,Weekend batch schedule changed repeatedly at the last minute without proper notice.
+EDU-1013,2026-10-05,Aravind Krishnan,Curriculum,2,Outdated course materials with broken lab exercises and missing practical datasets.
+EDU-1014,2026-11-20,Balaji Iyer,Support,1,Counselor stopped answering calls after full fee payment. Very disappointing follow-up.
+EDU-1015,2026-12-19,Nithya Shree,Parking,2,No bike parking near the institute campus and seating in the afternoon batch was overcrowded.
+EDU-1016,2026-10-23,Suresh Babu,LMS & Notes,2,Recorded class videos take forever to upload and audio quality is poor.
+EDU-1017,2026-11-13,Janani Murugan,Trainers,4,"Trainer teaching quality is amazing and very supportive, but placement cell follow-up is really slow."
+EDU-1018,2026-12-17,Priya Dharshini,Curriculum,3,"Practical lab assignments are great for beginners, however course fees feel too expensive."
+EDU-1019,2026-10-15,Harishankar R,Classrooms,3,"Mentors explain doubts patiently and clearly, although the classroom AC and Wi-Fi broke twice."
+EDU-1020,2026-11-20,Kavitha Selvam,Placements,3,"Mock interviews were very useful and confidence building, except actual company drives were delayed."
+EDU-1021,2026-12-04,Raghavan K,Batch Timing,4,"Syllabus coverage is thorough and well structured, yet weekend batch timings keep shifting."
+EDU-1022,2026-10-04,Balaji Iyer,Trainers,5,"Trainer romba nalla teach pannanga, ella doubts-um porumaiya clear pannanga. Semma class!"
+EDU-1023,2026-11-21,Dinesh Natarajan,Placements,5,"Placement guidance romba useful aa irundhuchu, mock interview super help aachu. Romba nandri!"
+EDU-1024,2026-12-18,Soundarya V,Curriculum,5,Hands-on project session vera level! Course content romba clear and practical.
+EDU-1025,2026-10-28,Vigneshwaran S,Placements,1,"Placement illa nu sonna thappu illa, course mudinju response illa. Paisa waste."
+EDU-1026,2026-11-14,Manoj Prabhu,Fees & Billing,2,"Fees romba costly, extra certificate charge pottanga. Worth illa."
+EDU-1027,2026-12-08,Kavitha Selvam,Classrooms,2,"Classroom Wi-Fi work aagala, lab system romba slow. Konjam sari pannunga."
+EDU-1028,2026-10-11,Manoj Prabhu,Trainers,4,"Trainer romba nalla explain pannanga, aana placement follow-up romba late aagudhu."
+EDU-1029,2026-11-13,Kavitha Selvam,Batch Timing,3,"Class content super aa irundhuchu, aana batch timing romba delay and confusing."
+EDU-1030,2026-12-24,Anitha Raj,Support,2,"Fee kattuna approm coordinator phone edukkala, response sari illa."
+EDU-1031,2026-10-11,Kavitha Selvam,Curriculum,4,"Notes romba useful, aana syllabus konjam outdated aa irukku."
+EDU-1032,2026-11-11,Shalini Devi,Trainers,5,பயிற்சியாளர் மிகத் தெளிவாகவும் பொறுமையாகவும் பாடம் நடத்தினார். மிகவும் நன்று.
+EDU-1033,2026-12-09,Meenakshi Sundaram,Placements,5,"நேர்காணல் பயிற்சி மிகவும் உதவியாக இருந்தது. நல்ல வேலை கிடைத்தது, நன்றி."
+EDU-1034,2026-10-31,Prakash Mani,Classrooms,5,வகுப்பறை சுத்தமாகவும் வசதியாகவும் இருந்தது. பயிற்சி சிறப்பு.
+EDU-1035,2026-11-22,Gayathri Mohan,Placements,1,வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை.
+EDU-1036,2026-12-03,Senthil Kumar,Fees & Billing,2,"கட்டணம் மிகவும் அதிகம், கூடுதல் கட்டணம் வசூலித்தார்கள். திருப்தியில்லை."
+EDU-1037,2026-10-27,Senthil Kumar,Batch Timing,2,வகுப்பு நேரம் தொடர்ந்து தாமதமாகிறது. மிகவும் சிரமமாக உள்ளது.
+EDU-1038,2026-11-03,Kavitha Selvam,Trainers,4,"ஆசிரியர் நல்லா சொல்லிக் கொடுத்தாங்க, ஆனால் வேலை வாய்ப்பு பதில் தாமதம்."
+EDU-1039,2026-12-04,Soundarya V,Curriculum,3,"பாடம் பயனுள்ளதாக இருந்தது, ஆனால் வகுப்பறை வசதி மோசம்."
+EDU-1040,2026-10-24,Meenakshi Sundaram,Batch Timing,3,Attended the weekday evening Data Science batch from 6 PM to 8 PM.
+EDU-1041,2026-11-26,Prakash Mani,LMS & Notes,3,Course notes are uploaded inside the student LMS portal after each module.
+EDU-1042,2026-12-18,Divya Ramesh,Support,3,Fee installment receipt was shared via email by the admin desk.
+EDU-1043,2026-10-19,Nithya Shree,General,3,Hmm
+EDU-1044,2026-11-18,Suresh Babu,General,3,Average
+EDU-1045,2026-12-22,Anitha Raj,Placements,1,"Oh great, another month with zero placement updates!"
+EDU-1046,2026-10-14,Meenakshi Sundaram,Classrooms,2,Awesome job breaking the classroom projector right before our demo.
+EDU-1047,2026-11-28,Shalini Devi,Support,1,"Thanks for nothing, still waiting for the certificate link."
+EDU-1048,2026-12-14,Soundarya V,General,4,👍👍💯
+EDU-1049,2026-10-02,Priya Dharshini,General,2,?!
+EDU-1050,2026-11-20,Priya Dharshini,Fees & Billing,5,"Horrible fees and terrible placement support, totally disappointed."
+EDU-1051,2026-12-12,Anitha Raj,Trainers,1,"Excellent trainer and super helpful mentors, learned so much every week!"
+EDU-1052,2026-10-19,Harishankar R,General,3,Ok ok
+EDU-1053,2026-11-04,Dinesh Natarajan,Support,5,Online hybrid batch: Batch coordinator responded quickly on WhatsApp whenever we needed schedule updates. Please improve next batch.
+EDU-1054,2026-10-18,Dinesh Natarajan,Parking,2,Morning session: No bike parking near the institute campus and seating in the afternoon batch was overcrowded. Please improve next batch.
+EDU-1055,2026-12-22,Raghavan K,Batch Timing,3,Attended the weekday evening Data Science batch from 6 PM to 8 PM. Sharing honest batch feedback.
+EDU-1056,2026-10-25,Priya Dharshini,Batch Timing,2,Weekend learner: Weekend batch schedule changed repeatedly at the last minute without proper notice. Checked at Gandhipuram branch.
+EDU-1057,2026-12-05,Saravanan P,Placements,5,"Placement guidance romba useful aa irundhuchu, mock interview super help aachu. Romba nandri! Overall worth noting."
+EDU-1058,2026-11-01,Senthil Kumar,Mentors,5,Python course: Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews. Checked at Gandhipuram branch.
+EDU-1059,2026-12-06,Meenakshi Sundaram,Support,1,Morning session: Counselor stopped answering calls after full fee payment. Very disappointing follow-up. Recommended for clarity.
+EDU-1060,2026-12-15,Shalini Devi,Classrooms,5,"Full-stack batch: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable. Hope admin resolves this soon."
+EDU-1061,2026-11-09,Vigneshwaran S,Curriculum,3,"Final module review: பாடம் பயனுள்ளதாக இருந்தது, ஆனால் வகுப்பறை வசதி மோசம். Recommended for clarity."
+EDU-1062,2026-12-22,Priya Dharshini,Trainers,4,"Final module review: ஆசிரியர் நல்லா சொல்லிக் கொடுத்தாங்க, ஆனால் வேலை வாய்ப்பு பதில் தாமதம். Sharing honest batch feedback."
+EDU-1063,2026-10-09,Priya Dharshini,Support,1,Python course: Counselor stopped answering calls after full fee payment. Very disappointing follow-up. Please improve next batch.
+EDU-1064,2026-10-18,Shalini Devi,Placements,1,Data analytics track: வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை. Sharing honest batch feedback.
+EDU-1065,2026-12-24,Divya Ramesh,Mentors,5,Morning session: Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews. Please improve next batch.
+EDU-1066,2026-11-11,Saravanan P,Support,2,"Full-stack batch: Fee kattuna approm coordinator phone edukkala, response sari illa. Please improve next batch."
+EDU-1067,2026-11-04,Deepak Venkat,Fees & Billing,2,"Morning session: Fees romba costly, extra certificate charge pottanga. Worth illa. Hope admin resolves this soon."
+EDU-1068,2026-10-31,Janani Murugan,Batch Timing,4,"Python course: Syllabus coverage is thorough and well structured, yet weekend batch timings keep shifting. Please improve next batch."
+EDU-1069,2026-11-14,Anitha Raj,Placements,1,"Online hybrid batch: Oh great, another month with zero placement updates!"
+EDU-1070,2026-10-03,Deepak Venkat,Trainers,4,"Morning session: ஆசிரியர் நல்லா சொல்லிக் கொடுத்தாங்க, ஆனால் வேலை வாய்ப்பு பதில் தாமதம். Sharing honest batch feedback."
+EDU-1071,2026-11-04,Harishankar R,Trainers,5,"Python course: Trainer romba nalla teach pannanga, ella doubts-um porumaiya clear pannanga. Semma class!"
+EDU-1072,2026-11-27,Balaji Iyer,Fees & Billing,5,"Online hybrid batch: Horrible fees and terrible placement support, totally disappointed. Hope admin resolves this soon."
+EDU-1073,2026-10-31,Dinesh Natarajan,Trainers,2,Full-stack batch: Trainer rushed through important SQL modules and ignored student doubts during class. Overall worth noting.
+EDU-1074,2026-11-30,Saravanan P,Support,2,"Final module review: Fee kattuna approm coordinator phone edukkala, response sari illa. Checked at Gandhipuram branch."
+EDU-1075,2026-11-21,Suresh Babu,Batch Timing,3,Online hybrid batch: Attended the weekday evening Data Science batch from 6 PM to 8 PM. Please improve next batch.
+EDU-1076,2026-10-21,Priya Dharshini,Mentors,5,Final module review: Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews. Recommended for clarity.
+EDU-1077,2026-12-17,Senthil Kumar,Trainers,4,"ஆசிரியர் நல்லா சொல்லிக் கொடுத்தாங்க, ஆனால் வேலை வாய்ப்பு பதில் தாமதம். Hope admin resolves this soon."
+EDU-1078,2026-11-28,Senthil Kumar,Classrooms,3,"Full-stack batch: Mentors explain doubts patiently and clearly, although the classroom AC and Wi-Fi broke twice. Checked at Gandhipuram branch."
+EDU-1079,2026-11-26,Soundarya V,Placements,5,"Morning session: நேர்காணல் பயிற்சி மிகவும் உதவியாக இருந்தது. நல்ல வேலை கிடைத்தது, நன்றி. Recommended for clarity."
+EDU-1080,2026-12-20,Gayathri Mohan,Batch Timing,3,"Data analytics track: Class content super aa irundhuchu, aana batch timing romba delay and confusing. Hope admin resolves this soon."
+EDU-1081,2026-11-27,Suresh Babu,Classrooms,5,"Final module review: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable."
+EDU-1082,2026-12-08,Raghavan K,LMS & Notes,5,Python course: Recorded sessions and downloadable notes in the portal were really helpful for weekend revision.
+EDU-1083,2026-11-12,Priya Dharshini,Batch Timing,3,"Python course: Class content super aa irundhuchu, aana batch timing romba delay and confusing. Hope admin resolves this soon."
+EDU-1084,2026-11-26,Balaji Iyer,Fees & Billing,5,"Online hybrid batch: Horrible fees and terrible placement support, totally disappointed. Checked at Gandhipuram branch."
+EDU-1085,2026-11-13,Priya Dharshini,Mentors,5,Online hybrid batch: Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews.
+EDU-1086,2026-12-03,Saravanan P,Curriculum,3,"Python course: பாடம் பயனுள்ளதாக இருந்தது, ஆனால் வகுப்பறை வசதி மோசம். Hope admin resolves this soon."
+EDU-1087,2026-12-23,Shalini Devi,Placements,5,"Weekend learner: Placement guidance romba useful aa irundhuchu, mock interview super help aachu. Romba nandri! Checked at Gandhipuram branch."
+EDU-1088,2026-11-18,Deepak Venkat,Curriculum,3,"Full-stack batch: பாடம் பயனுள்ளதாக இருந்தது, ஆனால் வகுப்பறை வசதி மோசம். Hope admin resolves this soon."
+EDU-1089,2026-11-24,Shalini Devi,Trainers,5,"Python course: Trainer romba nalla teach pannanga, ella doubts-um porumaiya clear pannanga. Semma class! Checked at Gandhipuram branch."
+EDU-1090,2026-12-12,Karthik Subramanian,LMS & Notes,5,Morning session: Recorded sessions and downloadable notes in the portal were really helpful for weekend revision. Sharing honest batch feedback.
+EDU-1091,2026-11-25,Gayathri Mohan,Batch Timing,2,Data analytics track: Weekend batch schedule changed repeatedly at the last minute without proper notice. Hope admin resolves this soon.
+EDU-1092,2026-10-10,Anitha Raj,Fees & Billing,1,Python course: Course fees are overpriced with hidden certification charges revealed only at the end.
+EDU-1093,2026-11-11,Dinesh Natarajan,Placements,1,வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை. Checked at Gandhipuram branch.
+EDU-1094,2026-11-06,Lakshmi Narayanan,Curriculum,3,"Morning session: பாடம் பயனுள்ளதாக இருந்தது, ஆனால் வகுப்பறை வசதி மோசம். Overall worth noting."
+EDU-1095,2026-12-15,Divya Ramesh,Fees & Billing,5,"Python course: Horrible fees and terrible placement support, totally disappointed. Checked at Gandhipuram branch."
+EDU-1096,2026-12-24,Manoj Prabhu,Batch Timing,3,"Weekend learner: Class content super aa irundhuchu, aana batch timing romba delay and confusing. Please improve next batch."
+EDU-1097,2026-10-26,Gayathri Mohan,LMS & Notes,2,Weekend learner: Recorded class videos take forever to upload and audio quality is poor. Please improve next batch.
+EDU-1098,2026-12-15,Manoj Prabhu,Curriculum,2,Online hybrid batch: Outdated course materials with broken lab exercises and missing practical datasets. Checked at Gandhipuram branch.
+EDU-1099,2026-12-17,Kavitha Selvam,Fees & Billing,5,"Morning session: Horrible fees and terrible placement support, totally disappointed. Sharing honest batch feedback."
+EDU-1100,2026-11-28,Anitha Raj,Curriculum,5,Full-stack batch: Hands-on project session vera level! Course content romba clear and practical. Checked at Gandhipuram branch.
+EDU-1101,2026-10-14,Senthil Kumar,Batch Timing,3,"Python course: Class content super aa irundhuchu, aana batch timing romba delay and confusing. Please improve next batch."
+EDU-1102,2026-12-14,Divya Ramesh,Parking,2,Final module review: No bike parking near the institute campus and seating in the afternoon batch was overcrowded. Hope admin resolves this soon.
+EDU-1103,2026-11-12,Revathi Bala,Curriculum,5,Data analytics track: Hands-on project session vera level! Course content romba clear and practical. Recommended for clarity.
+EDU-1104,2026-10-16,Raghavan K,Curriculum,5,Weekend learner: Hands-on mini projects and updated syllabus made learning data analytics super engaging and practical. Please improve next batch.
+EDU-1105,2026-10-31,Soundarya V,Support,1,Python course: Counselor stopped answering calls after full fee payment. Very disappointing follow-up. Sharing honest batch feedback.
+EDU-1106,2026-11-20,Manoj Prabhu,Classrooms,5,"Data analytics track: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable. Recommended for clarity."
+EDU-1107,2026-10-17,Saravanan P,Trainers,5,பயிற்சியாளர் மிகத் தெளிவாகவும் பொறுமையாகவும் பாடம் நடத்தினார். மிகவும் நன்று. Checked at Gandhipuram branch.
+EDU-1108,2026-10-01,Janani Murugan,Trainers,2,Weekend learner: Trainer rushed through important SQL modules and ignored student doubts during class. Recommended for clarity.
+EDU-1109,2026-11-22,Shalini Devi,Batch Timing,2,Morning session: வகுப்பு நேரம் தொடர்ந்து தாமதமாகிறது. மிகவும் சிரமமாக உள்ளது. Overall worth noting.
+EDU-1110,2026-10-18,Harishankar R,Curriculum,5,Full-stack batch: Hands-on project session vera level! Course content romba clear and practical. Sharing honest batch feedback.
+EDU-1111,2026-12-16,Divya Ramesh,Placements,5,"நேர்காணல் பயிற்சி மிகவும் உதவியாக இருந்தது. நல்ல வேலை கிடைத்தது, நன்றி. Recommended for clarity."
+EDU-1112,2026-12-22,Balaji Iyer,Placements,5,"Data analytics track: Placement guidance romba useful aa irundhuchu, mock interview super help aachu. Romba nandri! Checked at Gandhipuram branch."
+EDU-1113,2026-10-02,Meenakshi Sundaram,Trainers,4,"Online hybrid batch: ஆசிரியர் நல்லா சொல்லிக் கொடுத்தாங்க, ஆனால் வேலை வாய்ப்பு பதில் தாமதம். Overall worth noting."
+EDU-1114,2026-11-25,Shalini Devi,Support,3,Python course: Fee installment receipt was shared via email by the admin desk. Please improve next batch.
+EDU-1115,2026-11-06,Prakash Mani,Placements,1,"Final module review: Oh great, another month with zero placement updates! Checked at Gandhipuram branch."
+EDU-1116,2026-10-10,Vigneshwaran S,Fees & Billing,5,"Final module review: Horrible fees and terrible placement support, totally disappointed."
+EDU-1117,2026-10-30,Priya Dharshini,Curriculum,2,Outdated course materials with broken lab exercises and missing practical datasets. Hope admin resolves this soon.
+EDU-1118,2026-11-02,Dinesh Natarajan,Placements,1,Final module review: வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை. Hope admin resolves this soon.
+EDU-1119,2026-11-25,Divya Ramesh,Classrooms,3,"Online hybrid batch: Mentors explain doubts patiently and clearly, although the classroom AC and Wi-Fi broke twice. Please improve next batch."
+EDU-1120,2026-12-12,Kavitha Selvam,Trainers,5,"Weekend learner: Trainer romba nalla teach pannanga, ella doubts-um porumaiya clear pannanga. Semma class!"
+EDU-1121,2026-11-16,Raghavan K,Placements,1,"Online hybrid batch: Placement illa nu sonna thappu illa, course mudinju response illa. Paisa waste. Overall worth noting."
+EDU-1122,2026-10-20,Lakshmi Narayanan,Trainers,4,"Full-stack batch: Trainer romba nalla explain pannanga, aana placement follow-up romba late aagudhu. Recommended for clarity."
+EDU-1123,2026-10-23,Manoj Prabhu,Batch Timing,3,"Morning session: Class content super aa irundhuchu, aana batch timing romba delay and confusing. Overall worth noting."
+EDU-1124,2026-11-09,Balaji Iyer,Curriculum,5,Online hybrid batch: Hands-on mini projects and updated syllabus made learning data analytics super engaging and practical. Sharing honest batch feedback.
+EDU-1125,2026-12-21,Deepak Venkat,Classrooms,5,"Full-stack batch: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable. Checked at Gandhipuram branch."
+EDU-1126,2026-12-22,Manoj Prabhu,Classrooms,2,Classroom Wi-Fi kept disconnecting and the projector failed twice during live coding labs. Overall worth noting.
+EDU-1127,2026-10-21,Meenakshi Sundaram,Mentors,5,Data analytics track: Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews. Please improve next batch.
+EDU-1128,2026-11-05,Shalini Devi,Batch Timing,2,வகுப்பு நேரம் தொடர்ந்து தாமதமாகிறது. மிகவும் சிரமமாக உள்ளது. Sharing honest batch feedback.
+EDU-1129,2026-11-19,Prakash Mani,Curriculum,5,Online hybrid batch: Hands-on project session vera level! Course content romba clear and practical. Recommended for clarity.
+EDU-1130,2026-11-09,Revathi Bala,Fees & Billing,2,"Online hybrid batch: Fees romba costly, extra certificate charge pottanga. Worth illa. Checked at Gandhipuram branch."
+EDU-1131,2026-12-17,Deepak Venkat,Placements,5,Python course: Mock interviews and resume clinics helped me land a junior developer job within three weeks of completing the batch! Recommended for clarity.
+EDU-1132,2026-11-30,Gayathri Mohan,Batch Timing,3,Weekend learner: Attended the weekday evening Data Science batch from 6 PM to 8 PM. Checked at Gandhipuram branch.
+EDU-1133,2026-10-06,Raghavan K,Fees & Billing,1,Full-stack batch: Course fees are overpriced with hidden certification charges revealed only at the end. Recommended for clarity.
+EDU-1134,2026-10-28,Lakshmi Narayanan,Placements,1,Weekend learner: வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை. Hope admin resolves this soon.
+EDU-1135,2026-12-08,Anitha Raj,Placements,1,"Python course: Oh great, another month with zero placement updates! Please improve next batch."
+EDU-1136,2026-12-01,Meenakshi Sundaram,Trainers,1,"Python course: Excellent trainer and super helpful mentors, learned so much every week! Overall worth noting."
+EDU-1137,2026-11-05,Janani Murugan,Curriculum,5,Final module review: Hands-on project session vera level! Course content romba clear and practical. Please improve next batch.
+EDU-1138,2026-12-23,Soundarya V,Mentors,5,Weekend learner: Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews. Recommended for clarity.
+EDU-1139,2026-11-19,Senthil Kumar,Classrooms,2,"Morning session: Classroom Wi-Fi work aagala, lab system romba slow. Konjam sari pannunga. Please improve next batch."
+EDU-1140,2026-10-15,Shalini Devi,Batch Timing,4,"Full-stack batch: Syllabus coverage is thorough and well structured, yet weekend batch timings keep shifting. Recommended for clarity."
+EDU-1141,2026-11-05,Kavitha Selvam,Fees & Billing,1,Python course: Course fees are overpriced with hidden certification charges revealed only at the end. Please improve next batch.
+EDU-1142,2026-10-31,Harishankar R,Batch Timing,4,"Data analytics track: Syllabus coverage is thorough and well structured, yet weekend batch timings keep shifting. Hope admin resolves this soon."
+EDU-1143,2026-12-21,Nithya Shree,LMS & Notes,5,Weekend learner: Recorded sessions and downloadable notes in the portal were really helpful for weekend revision. Overall worth noting.
+EDU-1144,2026-10-18,Senthil Kumar,LMS & Notes,3,Weekend learner: Course notes are uploaded inside the student LMS portal after each module. Sharing honest batch feedback.
+EDU-1145,2026-11-22,Janani Murugan,Classrooms,2,Python course: Classroom Wi-Fi kept disconnecting and the projector failed twice during live coding labs. Overall worth noting.
+EDU-1146,2026-12-19,Divya Ramesh,Curriculum,3,"Online hybrid batch: பாடம் பயனுள்ளதாக இருந்தது, ஆனால் வகுப்பறை வசதி மோசம். Please improve next batch."
+EDU-1147,2026-12-21,Dinesh Natarajan,Placements,5,Full-stack batch: Mock interviews and resume clinics helped me land a junior developer job within three weeks of completing the batch!
+EDU-1148,2026-11-19,Kavitha Selvam,Support,3,Data analytics track: Fee installment receipt was shared via email by the admin desk. Please improve next batch.
+EDU-1149,2026-11-21,Priya Dharshini,Placements,5,Final module review: Mock interviews and resume clinics helped me land a junior developer job within three weeks of completing the batch! Checked at Gandhipuram branch.
+EDU-1150,2026-10-15,Vigneshwaran S,Batch Timing,3,"Morning session: Class content super aa irundhuchu, aana batch timing romba delay and confusing. Recommended for clarity."
+EDU-1151,2026-11-23,Suresh Babu,Trainers,2,Online hybrid batch: Trainer rushed through important SQL modules and ignored student doubts during class. Please improve next batch.
+EDU-1152,2026-12-12,Harishankar R,Placements,5,"Morning session: Placement guidance romba useful aa irundhuchu, mock interview super help aachu. Romba nandri! Overall worth noting."
+EDU-1153,2026-11-10,Deepak Venkat,Trainers,2,Full-stack batch: Trainer rushed through important SQL modules and ignored student doubts during class.
+EDU-1154,2026-12-11,Saravanan P,Classrooms,2,"Data analytics track: Classroom Wi-Fi work aagala, lab system romba slow. Konjam sari pannunga. Please improve next batch."
+EDU-1155,2026-12-15,Gayathri Mohan,Curriculum,2,Python course: Outdated course materials with broken lab exercises and missing practical datasets. Recommended for clarity.
+EDU-1156,2026-12-07,Saravanan P,Placements,5,"Final module review: நேர்காணல் பயிற்சி மிகவும் உதவியாக இருந்தது. நல்ல வேலை கிடைத்தது, நன்றி. Overall worth noting."
+EDU-1157,2026-11-27,Balaji Iyer,Classrooms,5,"Weekend learner: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable. Recommended for clarity."
+EDU-1158,2026-12-04,Kavitha Selvam,Classrooms,3,"Mentors explain doubts patiently and clearly, although the classroom AC and Wi-Fi broke twice. Please improve next batch."
+EDU-1159,2026-10-13,Meenakshi Sundaram,Trainers,4,"Online hybrid batch: Trainer teaching quality is amazing and very supportive, but placement cell follow-up is really slow. Please improve next batch."
+EDU-1160,2026-10-18,Priya Dharshini,Classrooms,5,"Data analytics track: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable. Hope admin resolves this soon."
+EDU-1161,2026-10-18,Aravind Krishnan,Placements,5,"Final module review: நேர்காணல் பயிற்சி மிகவும் உதவியாக இருந்தது. நல்ல வேலை கிடைத்தது, நன்றி. Please improve next batch."
+EDU-1162,2026-12-04,Deepak Venkat,Batch Timing,3,Full-stack batch: Attended the weekday evening Data Science batch from 6 PM to 8 PM. Overall worth noting.
+EDU-1163,2026-10-16,Harishankar R,Classrooms,2,Online hybrid batch: Awesome job breaking the classroom projector right before our demo. Please improve next batch.
+EDU-1164,2026-12-20,Soundarya V,Batch Timing,4,"Python course: Syllabus coverage is thorough and well structured, yet weekend batch timings keep shifting. Recommended for clarity."
+EDU-1165,2026-12-17,Nithya Shree,Trainers,4,"Online hybrid batch: ஆசிரியர் நல்லா சொல்லிக் கொடுத்தாங்க, ஆனால் வேலை வாய்ப்பு பதில் தாமதம். Sharing honest batch feedback."
+EDU-1166,2026-11-27,Karthik Subramanian,Batch Timing,2,Weekend learner: வகுப்பு நேரம் தொடர்ந்து தாமதமாகிறது. மிகவும் சிரமமாக உள்ளது. Recommended for clarity.
+EDU-1167,2026-10-29,Soundarya V,Classrooms,2,"Weekend learner: Classroom Wi-Fi work aagala, lab system romba slow. Konjam sari pannunga. Please improve next batch."
+EDU-1168,2026-12-16,Aravind Krishnan,LMS & Notes,3,Course notes are uploaded inside the student LMS portal after each module. Sharing honest batch feedback.
+EDU-1169,2026-11-08,Divya Ramesh,Classrooms,5,Morning session: வகுப்பறை சுத்தமாகவும் வசதியாகவும் இருந்தது. பயிற்சி சிறப்பு. Overall worth noting.
+EDU-1170,2026-11-01,Manoj Prabhu,Placements,1,"Full-stack batch: Oh great, another month with zero placement updates! Overall worth noting."
+EDU-1171,2026-11-07,Kavitha Selvam,Trainers,2,Morning session: Trainer rushed through important SQL modules and ignored student doubts during class. Checked at Gandhipuram branch.
+EDU-1172,2026-11-28,Soundarya V,Batch Timing,3,Final module review: Attended the weekday evening Data Science batch from 6 PM to 8 PM. Please improve next batch.
+EDU-1173,2026-11-12,Shalini Devi,Placements,1,Online hybrid batch: வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை. Sharing honest batch feedback.
+EDU-1174,2026-12-08,Aravind Krishnan,Support,1,"Weekend learner: Thanks for nothing, still waiting for the certificate link. Sharing honest batch feedback."
+EDU-1175,2026-11-10,Raghavan K,Parking,2,Weekend learner: No bike parking near the institute campus and seating in the afternoon batch was overcrowded. Please improve next batch.
+EDU-1176,2026-10-16,Meenakshi Sundaram,Classrooms,2,Final module review: Awesome job breaking the classroom projector right before our demo. Hope admin resolves this soon.
+EDU-1177,2026-11-04,Saravanan P,Trainers,1,"Weekend learner: Excellent trainer and super helpful mentors, learned so much every week! Hope admin resolves this soon."
+EDU-1178,2026-12-09,Soundarya V,Placements,5,"Final module review: Placement guidance romba useful aa irundhuchu, mock interview super help aachu. Romba nandri! Checked at Gandhipuram branch."
+EDU-1179,2026-11-23,Aravind Krishnan,Curriculum,2,Weekend learner: Outdated course materials with broken lab exercises and missing practical datasets. Sharing honest batch feedback.
+EDU-1180,2026-10-02,Shalini Devi,Batch Timing,3,Data analytics track: Attended the weekday evening Data Science batch from 6 PM to 8 PM. Overall worth noting.
+EDU-1181,2026-11-01,Nithya Shree,Curriculum,4,"Full-stack batch: Notes romba useful, aana syllabus konjam outdated aa irukku. Checked at Gandhipuram branch."
+EDU-1182,2026-12-16,Gayathri Mohan,Classrooms,2,Morning session: Classroom Wi-Fi kept disconnecting and the projector failed twice during live coding labs. Checked at Gandhipuram branch.
+EDU-1183,2026-12-02,Dinesh Natarajan,Batch Timing,4,"Weekend learner: Syllabus coverage is thorough and well structured, yet weekend batch timings keep shifting. Checked at Gandhipuram branch."
+EDU-1184,2026-10-24,Soundarya V,Batch Timing,2,Data analytics track: வகுப்பு நேரம் தொடர்ந்து தாமதமாகிறது. மிகவும் சிரமமாக உள்ளது. Sharing honest batch feedback.
+EDU-1185,2026-12-06,Divya Ramesh,Curriculum,5,Python course: Hands-on mini projects and updated syllabus made learning data analytics super engaging and practical. Recommended for clarity.
+EDU-1186,2026-12-10,Divya Ramesh,Fees & Billing,2,"Final module review: Fees romba costly, extra certificate charge pottanga. Worth illa. Overall worth noting."
+EDU-1187,2026-10-10,Manoj Prabhu,Batch Timing,2,Full-stack batch: வகுப்பு நேரம் தொடர்ந்து தாமதமாகிறது. மிகவும் சிரமமாக உள்ளது. Hope admin resolves this soon.
+EDU-1188,2026-12-15,Aravind Krishnan,Placements,1,Final module review: வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை. Overall worth noting.
+EDU-1189,2026-10-24,Manoj Prabhu,Placements,1,Online hybrid batch: Terrible placement support after course completion. Zero interview calls and no follow-up from HR team. Overall worth noting.
+EDU-1190,2026-11-24,Suresh Babu,Classrooms,2,Python course: Awesome job breaking the classroom projector right before our demo.
+EDU-1191,2026-12-21,Deepak Venkat,Batch Timing,2,Data analytics track: வகுப்பு நேரம் தொடர்ந்து தாமதமாகிறது. மிகவும் சிரமமாக உள்ளது. Overall worth noting.
+EDU-1192,2026-12-13,Shalini Devi,Placements,5,"Online hybrid batch: நேர்காணல் பயிற்சி மிகவும் உதவியாக இருந்தது. நல்ல வேலை கிடைத்தது, நன்றி."
+EDU-1193,2026-10-30,Revathi Bala,Fees & Billing,1,Final module review: Course fees are overpriced with hidden certification charges revealed only at the end. Hope admin resolves this soon.
+EDU-1194,2026-10-25,Aravind Krishnan,Placements,1,"Data analytics track: Placement illa nu sonna thappu illa, course mudinju response illa. Paisa waste. Recommended for clarity."
+EDU-1195,2026-12-21,Meenakshi Sundaram,Placements,3,"Mock interviews were very useful and confidence building, except actual company drives were delayed. Hope admin resolves this soon."
+EDU-1196,2026-12-10,Lakshmi Narayanan,Classrooms,5,"Full-stack batch: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable. Recommended for clarity."
+EDU-1197,2026-12-08,Revathi Bala,Classrooms,3,"Online hybrid batch: Mentors explain doubts patiently and clearly, although the classroom AC and Wi-Fi broke twice. Sharing honest batch feedback."
+EDU-1198,2026-12-24,Janani Murugan,Curriculum,4,"Python course: Notes romba useful, aana syllabus konjam outdated aa irukku. Recommended for clarity."
+EDU-1199,2026-11-18,Shalini Devi,Placements,1,"Final module review: Oh great, another month with zero placement updates! Please improve next batch."
+EDU-1200,2026-11-15,Harishankar R,Trainers,1,"Full-stack batch: Excellent trainer and super helpful mentors, learned so much every week! Sharing honest batch feedback."
+EDU-1201,2026-12-18,Harishankar R,Mentors,5,Full-stack batch: Mentors gave thoughtful feedback on every assignment and guided us through GitHub portfolio reviews.
+EDU-1202,2026-10-11,Harishankar R,Placements,1,Python course: வேலை வாய்ப்பு உதவி சரியில்லை. பயிற்சி முடிந்த பின் பதில் இல்லை. Overall worth noting.
+EDU-1203,2026-10-29,Harishankar R,Trainers,4,"Final module review: ஆசிரியர் நல்லா சொல்லிக் கொடுத்தாங்க, ஆனால் வேலை வாய்ப்பு பதில் தாமதம்."
+EDU-1204,2026-11-15,Saravanan P,Classrooms,5,"Final module review: Air-conditioned classrooms, fast Wi-Fi, and clean lab computers made daily offline sessions comfortable. Overall worth noting."
+EDU-1205,2026-10-01,Deepak Venkat,Support,2,"Weekend learner: Fee kattuna approm coordinator phone edukkala, response sari illa. Checked at Gandhipuram branch."
+EDU-1206,2026-10-03,Divya Ramesh,Trainers,5,Data analytics track: The Python trainer explained every concept clearly with real-world examples and patiently cleared doubts. Sharing honest batch feedback.
+EDU-1207,2026-11-02,Senthil Kumar,Placements,1,"Full-stack batch: Oh great, another month with zero placement updates! Sharing honest batch feedback."
+EDU-1208,2026-12-14,Lakshmi Narayanan,Curriculum,4,"Notes romba useful, aana syllabus konjam outdated aa irukku. Hope admin resolves this soon."
+EDU-1209,2026-12-13,Manoj Prabhu,Fees & Billing,5,"Morning session: Horrible fees and terrible placement support, totally disappointed. Hope admin resolves this soon."
+EDU-1210,2026-12-22,Nithya Shree,Placements,1,"Morning session: Placement illa nu sonna thappu illa, course mudinju response illa. Paisa waste."

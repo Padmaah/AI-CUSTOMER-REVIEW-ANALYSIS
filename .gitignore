@@ -20,7 +20,9 @@ Thumbs.db
 .vscode/
 .idea/
 
-# Temporary uploads / exports
+# Temporary uploads / exports / runtime DB
 uploads/
 temp/
+data/*.db
+data/*.db-journal
 *.log

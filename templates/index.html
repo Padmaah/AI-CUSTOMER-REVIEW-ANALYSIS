@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PATTENIZER – AI CUSTOMER REVIEW ANALYZER</title>
+  <title>PATTENIZER – AI Customer Review Analyzer v2</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -26,7 +26,7 @@
         </div>
         <div class="brand-text">
           <span class="brand-name">PATTENIZER</span>
-          <span class="brand-subtitle">AI Review Analyzer</span>
+          <span class="brand-subtitle">AI Review Analyzer v2</span>
         </div>
         <button id="closeSidebarBtn" class="icon-btn mobile-only" type="button" aria-label="Close navigation menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -34,6 +34,16 @@
             <line x1="6" y1="6" x2="18" y2="18" />
           </svg>
         </button>
+      </div>
+
+      <!-- Business / Branch Switcher -->
+      <div class="sidebar-workspace">
+        <div class="workspace-head">
+          <span class="nav-group-label" style="margin:0;">Business / Branch</span>
+          <button id="openNewBizBtn" class="mini-add-btn" type="button" title="Add business or branch">+ New</button>
+        </div>
+        <select id="workspaceSelect" class="sidebar-select" aria-label="Select business or branch"></select>
+        <div id="workspaceMeta" class="workspace-meta">Loading workspaces...</div>
       </div>
 
       <nav class="sidebar-nav">
@@ -75,21 +85,30 @@
           <span>Customer Insights</span>
         </button>
 
+        <button class="nav-item" type="button" data-section="compare">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10" />
+            <line x1="12" y1="20" x2="12" y2="4" />
+            <line x1="6" y1="20" x2="6" y2="14" />
+          </svg>
+          <span>History &amp; Compare</span>
+        </button>
+
         <button class="nav-item" type="button" data-section="recommendations">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <path d="M9 18h6" />
             <path d="M10 22h4" />
             <path d="M12 2a7 7 0 0 0-4 12.74V17h8v-2.26A7 7 0 0 0 12 2z" />
           </svg>
-          <span>Business Recommendations</span>
+          <span>Recommendations</span>
         </button>
       </nav>
 
       <div class="sidebar-footer">
         <div class="dataset-status-card">
-          <span class="status-label">Active Dataset</span>
-          <strong id="sidebarDatasetName" class="status-value">No file analyzed yet</strong>
-          <span id="sidebarDatasetMeta" class="status-meta">Upload CSV/Excel or load sample</span>
+          <span class="status-label">Active View</span>
+          <strong id="sidebarDatasetName" class="status-value">Loading...</strong>
+          <span id="sidebarDatasetMeta" class="status-meta">English &bull; Tamil &bull; Thanglish</span>
         </div>
       </div>
     </aside>
@@ -108,21 +127,23 @@
           </button>
           <div>
             <h1 class="app-title">PATTENIZER – AI CUSTOMER REVIEW ANALYZER</h1>
-            <p id="pageSubtitle" class="app-subtitle">VADER Sentiment Intelligence &amp; Evidence-Based Customer Insights</p>
+            <p id="pageSubtitle" class="app-subtitle">Multilingual Sentiment (EN &bull; Tamil &bull; Thanglish) &bull; Dynamic Topics &bull; Multi-Branch Analytics</p>
           </div>
         </div>
 
         <div class="topbar-actions">
-          <button id="topLoadSampleBtn" class="btn btn-outline btn-sm" type="button">
-            Load Sample Data
-          </button>
-          <button id="topUploadBtn" class="btn btn-primary btn-sm" type="button">
-            + Upload Reviews
-          </button>
+          <button id="topCompareBtn" class="btn btn-outline btn-sm" type="button">Compare Branches</button>
+          <button id="topUploadBtn" class="btn btn-primary btn-sm" type="button">+ Upload Reviews</button>
         </div>
       </header>
 
-      <!-- Global Alert / Notification Banner -->
+      <!-- Snapshot Banner (Shown when viewing an earlier reopened analysis snapshot) -->
+      <div id="snapshotBanner" class="snapshot-banner hidden">
+        <span>Viewing reopened snapshot: <strong id="snapshotBannerTitle"></strong></span>
+        <button id="backToLiveBtn" class="btn btn-outline btn-sm" type="button">Back to All Saved Reviews</button>
+      </div>
+
+      <!-- Global Alert Banner -->
       <div id="alertBanner" class="alert-banner hidden" role="alert">
         <div class="alert-content">
           <span id="alertIcon" class="alert-icon" aria-hidden="true">!</span>
@@ -135,7 +156,7 @@
       <div id="loadingOverlay" class="loading-overlay hidden" aria-live="polite">
         <div class="spinner-card">
           <div class="spinner"></div>
-          <p id="loadingText">Analyzing customer reviews with VADER NLP...</p>
+          <p id="loadingText">Analyzing customer reviews (EN / Tamil / Thanglish)...</p>
         </div>
       </div>
 
@@ -144,50 +165,52 @@
         <section id="section-dashboard" class="page-section active" aria-labelledby="dashboardHeading">
           <div class="section-header">
             <div>
-              <h2 id="dashboardHeading" class="section-title">Executive Sentiment Dashboard</h2>
-              <p class="section-desc">Real-time sentiment distribution and score breakdown computed directly from your uploaded reviews.</p>
+              <div class="title-with-pill">
+                <h2 id="dashboardHeading" class="section-title">Executive Sentiment Dashboard</h2>
+                <span id="domainBadge" class="domain-pill hidden">General Business</span>
+              </div>
+              <p id="dashboardDesc" class="section-desc">Real-time multilingual sentiment, praise/complaint separation, and monthly performance.</p>
             </div>
             <div id="dashboardExportGroup" class="action-group hidden">
               <button class="btn btn-outline btn-sm export-csv-btn" type="button">Export CSV</button>
               <button class="btn btn-secondary btn-sm export-excel-btn" type="button">Export Excel</button>
+              <button class="btn btn-primary btn-sm export-report-btn" type="button">Download Report</button>
             </div>
           </div>
 
-          <!-- Empty State Banner (Visible until dataset is analyzed) -->
-          <div id="dashboardEmptyState" class="empty-hero-card">
-            <div class="empty-hero-badge">AI NLP READY</div>
-            <h3>Turn Raw Customer Reviews into Actionable Insights</h3>
+          <!-- Empty State Banner -->
+          <div id="dashboardEmptyState" class="empty-hero-card hidden">
+            <div class="empty-hero-badge">VERSION 2 READY</div>
+            <h3>Understand Feedback Across Languages, Branches &amp; Months</h3>
             <p>
-              Upload a CSV or Excel spreadsheet containing customer feedback, or explore the platform immediately using the built-in 40-review sample dataset. All metrics, charts, and recommendations are generated dynamically from real data.
+              Upload a CSV or Excel file with 200+ reviews in English, Tamil, or Thanglish, or explore the pre-loaded hospital and training institute workspaces. Duplicates are automatically skipped.
             </p>
             <div class="empty-hero-actions">
               <button id="emptyUploadBtn" class="btn btn-primary" type="button">Upload CSV / Excel File</button>
-              <button id="emptySampleBtn" class="btn btn-outline" type="button">Analyze Sample Dataset</button>
-              <a class="btn btn-ghost" href="/api/download-sample">Download Sample CSV</a>
+              <button id="emptySampleHospitalBtn" class="btn btn-outline" type="button">Load Hospital Sample (220)</button>
+              <button id="emptySampleInstituteBtn" class="btn btn-outline" type="button">Load Institute Sample (210)</button>
             </div>
           </div>
 
-          <!-- KPI Cards -->
-          <div class="kpi-grid">
+          <!-- 6 KPI Cards -->
+          <div class="kpi-grid kpi-grid-6">
             <article class="kpi-card">
               <div class="kpi-header">
-                <span class="kpi-label">Total Valid Reviews</span>
+                <span class="kpi-label">Total Reviews</span>
                 <span class="kpi-icon kpi-icon-purple">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
                     <circle cx="9" cy="7" r="4" />
-                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
                   </svg>
                 </span>
               </div>
               <div id="kpiTotal" class="kpi-value">--</div>
-              <div id="kpiTotalSub" class="kpi-sub">Awaiting dataset upload</div>
+              <div id="kpiTotalSub" class="kpi-sub">Unique saved reviews</div>
             </article>
 
             <article class="kpi-card">
               <div class="kpi-header">
-                <span class="kpi-label">Positive Reviews</span>
+                <span class="kpi-label">Positive</span>
                 <span class="kpi-icon kpi-icon-green">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3" />
@@ -200,7 +223,23 @@
 
             <article class="kpi-card">
               <div class="kpi-header">
-                <span class="kpi-label">Negative Reviews</span>
+                <span class="kpi-label">Mixed (Both)</span>
+                <span class="kpi-icon kpi-icon-purple">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="17 1 21 5 17 9" />
+                    <path d="M3 11V9a4 4 0 0 1 4-4h14" />
+                    <polyline points="7 23 3 19 7 15" />
+                    <path d="M21 13v2a4 4 0 0 1-4 4H3" />
+                  </svg>
+                </span>
+              </div>
+              <div id="kpiMixed" class="kpi-value text-mixed">--</div>
+              <div id="kpiMixedPct" class="kpi-sub">Praise + complaint</div>
+            </article>
+
+            <article class="kpi-card">
+              <div class="kpi-header">
+                <span class="kpi-label">Negative</span>
                 <span class="kpi-icon kpi-icon-red">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <path d="M10 15v4a3 3 0 0 0 3 3l4-9V2H5.72a2 2 0 0 0-2 1.7l-1.38 9a2 2 0 0 0 2 2.3zm7-13h2.67A2.31 2.31 0 0 1 22 4v7a2.31 2.31 0 0 1-2.33 2H17" />
@@ -213,7 +252,7 @@
 
             <article class="kpi-card">
               <div class="kpi-header">
-                <span class="kpi-label">Neutral Reviews</span>
+                <span class="kpi-label">Neutral</span>
                 <span class="kpi-icon kpi-icon-blue">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                     <circle cx="12" cy="12" r="10" />
@@ -224,39 +263,56 @@
               <div id="kpiNeutral" class="kpi-value text-neutral">--</div>
               <div id="kpiNeutralPct" class="kpi-sub">0.0% of total</div>
             </article>
+
+            <article class="kpi-card kpi-card-clickable" id="kpiFlaggedCard" title="Click to inspect flagged reviews">
+              <div class="kpi-header">
+                <span class="kpi-label">Needs Review</span>
+                <span class="kpi-icon kpi-icon-warn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" />
+                    <line x1="12" y1="9" x2="12" y2="13" />
+                    <line x1="12" y1="17" x2="12.01" y2="17" />
+                  </svg>
+                </span>
+              </div>
+              <div id="kpiFlagged" class="kpi-value text-warn">--</div>
+              <div id="kpiFlaggedSub" class="kpi-sub">Flagged ambiguous</div>
+            </article>
           </div>
 
-          <!-- Sentiment Percentage Bar + Avg Compound Strip -->
-          <div id="sentimentRatioCard" class="card hidden">
+          <!-- Sentiment Percentage Bar -->
+          <div id="sentimentRatioCard" class="card hidden mb-24">
             <div class="ratio-header">
               <div>
                 <h3 class="card-title">Sentiment Share Breakdown</h3>
                 <p id="datasetColumnMeta" class="card-subtitle"></p>
               </div>
               <div class="compound-pill">
-                <span>Avg VADER Compound:</span>
+                <span>Avg Sentiment Score:</span>
                 <strong id="avgCompoundValue">0.000</strong>
               </div>
             </div>
             <div class="stacked-bar" aria-label="Sentiment proportion bar">
               <div id="barPos" class="stacked-segment seg-pos" style="width: 0%"></div>
+              <div id="barMix" class="stacked-segment seg-mix" style="width: 0%"></div>
               <div id="barNeu" class="stacked-segment seg-neu" style="width: 0%"></div>
               <div id="barNeg" class="stacked-segment seg-neg" style="width: 0%"></div>
             </div>
             <div class="ratio-legend">
               <span><i class="dot dot-pos"></i> Positive <strong id="legendPosPct">0%</strong></span>
+              <span><i class="dot dot-mix"></i> Mixed <strong id="legendMixPct">0%</strong></span>
               <span><i class="dot dot-neu"></i> Neutral <strong id="legendNeuPct">0%</strong></span>
               <span><i class="dot dot-neg"></i> Negative <strong id="legendNegPct">0%</strong></span>
             </div>
           </div>
 
-          <!-- Interactive Charts Row -->
-          <div class="charts-grid">
+          <!-- Charts Row 1 -->
+          <div class="charts-grid mb-24">
             <article class="card chart-card">
               <div class="card-header-inline">
                 <div>
-                  <h3 class="card-title">Sentiment Distribution (Pie Chart)</h3>
-                  <p class="card-subtitle">Proportion of Positive, Neutral, and Negative reviews</p>
+                  <h3 class="card-title">Sentiment Distribution</h3>
+                  <p class="card-subtitle">Positive, Mixed (both praise &amp; complaint), Neutral, and Negative</p>
                 </div>
               </div>
               <div class="chart-container">
@@ -268,13 +324,42 @@
             <article class="card chart-card">
               <div class="card-header-inline">
                 <div>
-                  <h3 class="card-title">Sentiment Intensity (Bar Chart)</h3>
-                  <p class="card-subtitle">Review counts across VADER compound score bands</p>
+                  <h3 class="card-title">Sentiment Intensity Bands</h3>
+                  <p class="card-subtitle">Review counts across multilingual compound score ranges</p>
                 </div>
               </div>
               <div class="chart-container">
                 <canvas id="sentimentBarChart"></canvas>
                 <div id="barEmptyOverlay" class="chart-empty-msg">Analyze a dataset to render chart</div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Charts Row 2: Language Split + Monthly Trend -->
+          <div class="charts-grid">
+            <article class="card chart-card">
+              <div class="card-header-inline">
+                <div>
+                  <h3 class="card-title">Detected Languages</h3>
+                  <p class="card-subtitle">Automatic detection across English, Tamil, Thanglish, and Mixed</p>
+                </div>
+              </div>
+              <div class="chart-container">
+                <canvas id="languageChart"></canvas>
+                <div id="langEmptyOverlay" class="chart-empty-msg">No language data yet</div>
+              </div>
+            </article>
+
+            <article class="card chart-card">
+              <div class="card-header-inline">
+                <div>
+                  <h3 class="card-title">Monthly Sentiment Trend</h3>
+                  <p class="card-subtitle">Month-over-month positive, mixed, and negative rates</p>
+                </div>
+              </div>
+              <div class="chart-container">
+                <canvas id="dashboardMonthlyChart"></canvas>
+                <div id="monthlyEmptyOverlay" class="chart-empty-msg">Upload reviews with a date column to see monthly trends</div>
               </div>
             </article>
           </div>
@@ -285,14 +370,38 @@
           <div class="section-header">
             <div>
               <h2 id="uploadHeading" class="section-title">Upload Customer Reviews</h2>
-              <p class="section-desc">Import a CSV or Excel dataset (up to 10 MB). Review columns are detected automatically or can be selected manually.</p>
+              <p class="section-desc">Upload CSV or Excel files (200+ reviews supported, up to 10 MB). Save into an existing branch without duplicates, or create a new business.</p>
             </div>
-            <a class="btn btn-outline btn-sm" href="/api/download-sample">Download Sample CSV</a>
           </div>
 
-          <div class="upload-layout">
+          <div class="upload-layout mb-24">
             <div class="card upload-card">
               <form id="uploadForm">
+                <!-- Target Workspace Selection -->
+                <div class="upload-target-box">
+                  <label class="field-label">Save Into Business / Branch</label>
+                  <div class="radio-row">
+                    <label class="radio-pill">
+                      <input type="radio" name="targetMode" value="existing" checked />
+                      <span>Existing Business / Branch</span>
+                    </label>
+                    <label class="radio-pill">
+                      <input type="radio" name="targetMode" value="new" />
+                      <span>+ Create New Business</span>
+                    </label>
+                  </div>
+
+                  <div id="existingBizGroup" class="mt-10">
+                    <select id="uploadBizSelect" class="form-select"></select>
+                    <small class="help-text">New reviews are merged into this branch; duplicate reviews are skipped automatically.</small>
+                  </div>
+
+                  <div id="newBizGroup" class="new-biz-fields hidden mt-10">
+                    <input id="newBizNameInput" type="text" class="form-input" placeholder="Business name (e.g. City Dental Care)" />
+                    <input id="newBizLocInput" type="text" class="form-input" placeholder="Branch / Location (e.g. Madurai)" />
+                  </div>
+                </div>
+
                 <div id="dropZone" class="drop-zone" tabindex="0" role="button" aria-label="Choose or drop CSV or Excel file">
                   <input id="fileInput" type="file" accept=".csv,.xlsx,.xls" hidden />
                   <div class="drop-zone-icon" aria-hidden="true">
@@ -304,7 +413,7 @@
                   </div>
                   <h4>Drag &amp; drop your review file here</h4>
                   <p>or <span class="link-accent">browse from your computer</span></p>
-                  <small>Accepted formats: <strong>.csv</strong>, <strong>.xlsx</strong>, <strong>.xls</strong> &bull; Max size: <strong>10 MB</strong></small>
+                  <small>Accepted: <strong>.csv</strong>, <strong>.xlsx</strong>, <strong>.xls</strong> &bull; Handles <strong>200+ reviews</strong> in one upload &bull; Max <strong>10 MB</strong></small>
                 </div>
 
                 <!-- Selected File Preview & Column Mapping -->
@@ -322,41 +431,71 @@
                     <select id="columnSelect" class="form-select">
                       <option value="">Auto-detect review column</option>
                     </select>
-                    <small class="help-text">We automatically detect common names like <code>review_text</code>, <code>feedback</code>, or <code>comment</code>. Override if needed.</small>
+                  </div>
+
+                  <div class="column-selector-group">
+                    <label for="analysisLabelInput">Snapshot Label (Optional)</label>
+                    <input id="analysisLabelInput" type="text" class="form-input" placeholder="e.g. December 2026 Export" />
                   </div>
                 </div>
 
                 <div class="upload-actions">
                   <button id="analyzeSubmitBtn" class="btn btn-primary" type="submit" disabled>
-                    Run AI Sentiment Analysis
-                  </button>
-                  <button id="uploadSampleBtn" class="btn btn-outline" type="button">
-                    Try Built-in Sample Dataset
+                    Analyze &amp; Save Reviews
                   </button>
                 </div>
               </form>
+
+              <!-- Upload Result / Dedupe Summary -->
+              <div id="uploadReportCard" class="dedupe-report hidden"></div>
             </div>
 
             <aside class="card guide-card">
-              <h3 class="card-title">Dataset Guidelines</h3>
+              <h3 class="card-title">Version 2 Capabilities</h3>
               <ul class="checklist">
-                <li>
-                  <strong>Supported Files:</strong> Standard UTF-8 or Windows CSV files and Excel workbooks (<code>.xlsx</code>, <code>.xls</code>).
-                </li>
-                <li>
-                  <strong>Required Content:</strong> At least one text column containing customer reviews, comments, or feedback.
-                </li>
-                <li>
-                  <strong>Optional Metadata:</strong> Columns such as <code>customer_name</code>, <code>date</code>, <code>service_category</code>, or <code>rating</code> are automatically linked in the Review Explorer and exports.
-                </li>
-                <li>
-                  <strong>Data Cleaning:</strong> Blank or missing review rows are safely skipped and reported in the summary metrics.
-                </li>
-                <li>
-                  <strong>VADER Scoring Rules:</strong> Compound &ge; <code>0.05</code> is Positive, &le; <code>-0.05</code> is Negative, and in between is Neutral.
-                </li>
+                <li><strong>Multilingual NLP:</strong> Scores English, Tamil script (தமிழ்), and Thanglish (romanized Tamil) including negation cues like <em>nalla illa</em>.</li>
+                <li><strong>Praise + Complaint Split:</strong> Separates positive and negative statements inside the same review and marks it <strong>Mixed</strong>.</li>
+                <li><strong>Flagging:</strong> Flags vague text, emoji-only rows, sarcastic cues, and rating-vs-text mismatches for manual check.</li>
+                <li><strong>Dynamic Topics:</strong> Discovers relevant topics directly from hospitals, training institutes, or any other business.</li>
+                <li><strong>Zero Duplicates:</strong> Re-uploading an overlapping file skips duplicates safely and reports exact counts.</li>
+                <li><strong>Error Handling:</strong> Rejects empty, headers-only, corrupt, non-spreadsheet, or numeric-only files with clear messages.</li>
               </ul>
             </aside>
+          </div>
+
+          <!-- Sample Datasets Gallery -->
+          <div class="card">
+            <h3 class="card-title">Built-in Sample Datasets (Download or Load in 1 Click)</h3>
+            <p class="card-subtitle">All sample files are authorized demonstration datasets with realistic multilingual reviews.</p>
+            <div class="sample-grid">
+              <div class="sample-card">
+                <span class="sample-tag">Healthcare / Hospital</span>
+                <h4>Apollo Care Clinic – Chennai</h4>
+                <p>220 reviews across Oct–Dec 2026 covering doctors, nursing, waiting time, billing, pharmacy, cleanliness, Tamil &amp; Thanglish.</p>
+                <div class="sample-actions">
+                  <button class="btn btn-primary btn-sm load-sample-btn" data-dataset="hospital" type="button">Analyze Sample</button>
+                  <a class="btn btn-outline btn-sm" href="/api/download-sample/hospital">Download CSV</a>
+                </div>
+              </div>
+              <div class="sample-card">
+                <span class="sample-tag">Education / Institute</span>
+                <h4>SkillForge Institute – Coimbatore</h4>
+                <p>210 reviews across Oct–Dec 2026 covering trainers, placements, curriculum, classrooms, fees, batch timings, Tamil &amp; Thanglish.</p>
+                <div class="sample-actions">
+                  <button class="btn btn-primary btn-sm load-sample-btn" data-dataset="institute" type="button">Analyze Sample</button>
+                  <a class="btn btn-outline btn-sm" href="/api/download-sample/institute">Download CSV</a>
+                </div>
+              </div>
+              <div class="sample-card">
+                <span class="sample-tag">SaaS / Version 1</span>
+                <h4>Pattenizer SaaS Sample</h4>
+                <p>Original 40-review software dataset retained for full backward compatibility with Version 1.</p>
+                <div class="sample-actions">
+                  <button class="btn btn-outline btn-sm load-sample-btn" data-dataset="saas" type="button">Analyze Sample</button>
+                  <a class="btn btn-outline btn-sm" href="/api/download-sample/saas">Download CSV</a>
+                </div>
+              </div>
+            </div>
           </div>
         </section>
 
@@ -365,40 +504,75 @@
           <div class="section-header">
             <div>
               <h2 id="reviewsHeading" class="section-title">Individual Review Analysis</h2>
-              <p class="section-desc">Search, filter by sentiment, inspect VADER scores, and export analyzed results.</p>
+              <p class="section-desc">Filter by date, topic, language, sentiment, or flagged status. Inspect praise/complaints separately and draft editable replies.</p>
             </div>
             <div class="action-group">
               <button class="btn btn-outline btn-sm export-csv-btn" type="button" disabled>Export CSV</button>
               <button class="btn btn-secondary btn-sm export-excel-btn" type="button" disabled>Export Excel</button>
+              <button class="btn btn-primary btn-sm export-report-btn" type="button" disabled>Report (HTML/PDF)</button>
             </div>
           </div>
 
-          <!-- Filter Toolbar -->
+          <!-- Advanced Filter Toolbar -->
           <div class="card toolbar-card">
-            <div class="toolbar-grid">
+            <div class="toolbar-grid-v2">
               <div class="search-box">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
                   <circle cx="11" cy="11" r="8" />
                   <line x1="21" y1="21" x2="16.65" y2="16.65" />
                 </svg>
-                <input id="reviewSearchInput" type="search" placeholder="Search review text, customer, or category..." aria-label="Search reviews" />
+                <input id="reviewSearchInput" type="search" placeholder="Search review, praise, complaint, topic, customer..." aria-label="Search reviews" />
               </div>
 
+              <select id="topicFilterSelect" class="form-select" aria-label="Filter by topic">
+                <option value="ALL">All Topics</option>
+              </select>
+
+              <select id="languageFilterSelect" class="form-select" aria-label="Filter by language">
+                <option value="ALL">All Languages</option>
+                <option value="English">English</option>
+                <option value="Thanglish">Thanglish</option>
+                <option value="Tamil">Tamil</option>
+                <option value="Tamil + English">Tamil + English</option>
+                <option value="Unknown">Unknown / Symbols</option>
+              </select>
+
+              <div class="date-filter-pair">
+                <input id="dateFromInput" type="date" class="form-input" title="From date" aria-label="Filter from date" />
+                <span class="date-sep">to</span>
+                <input id="dateToInput" type="date" class="form-input" title="To date" aria-label="Filter to date" />
+              </div>
+            </div>
+
+            <div class="toolbar-row-bottom">
               <div class="filter-pills" role="group" aria-label="Filter by sentiment">
                 <button class="pill-btn active" type="button" data-filter="ALL">All</button>
                 <button class="pill-btn" type="button" data-filter="Positive">Positive</button>
+                <button class="pill-btn" type="button" data-filter="Mixed">Mixed</button>
                 <button class="pill-btn" type="button" data-filter="Negative">Negative</button>
                 <button class="pill-btn" type="button" data-filter="Neutral">Neutral</button>
+                <button class="pill-btn pill-warn" type="button" data-filter="Flagged">Flagged</button>
               </div>
 
-              <select id="reviewSortSelect" class="form-select sort-select" aria-label="Sort reviews">
-                <option value="row">Sort: Original Order</option>
-                <option value="compound_desc">Sort: Most Positive First</option>
-                <option value="compound_asc">Sort: Most Negative First</option>
-              </select>
+              <div class="toolbar-right-controls">
+                <select id="reviewSortSelect" class="form-select sort-select" aria-label="Sort reviews">
+                  <option value="row">Sort: Original Order</option>
+                  <option value="date_desc">Sort: Newest Date First</option>
+                  <option value="compound_desc">Sort: Most Positive First</option>
+                  <option value="compound_asc">Sort: Most Negative First</option>
+                  <option value="flagged">Sort: Flagged First</option>
+                </select>
+                <button id="clearFiltersBtn" class="btn btn-ghost btn-sm" type="button">Clear Filters</button>
+              </div>
             </div>
+
             <div class="toolbar-meta">
               <span id="reviewCountLabel">No reviews loaded yet.</span>
+              <div id="paginationBar" class="pagination-bar hidden">
+                <button id="prevPageBtn" class="btn btn-outline btn-xs" type="button">&laquo; Prev</button>
+                <span id="pageIndicator" class="page-indicator">Page 1 of 1</span>
+                <button id="nextPageBtn" class="btn btn-outline btn-xs" type="button">Next &raquo;</button>
+              </div>
             </div>
           </div>
 
@@ -409,18 +583,16 @@
                 <thead>
                   <tr>
                     <th>#</th>
-                    <th>Customer / Meta</th>
-                    <th>Customer Review</th>
+                    <th>Meta</th>
+                    <th>Review, Praise / Complaints &amp; Topics</th>
                     <th>Sentiment</th>
-                    <th>Compound Score</th>
-                    <th>Pos / Neu / Neg</th>
+                    <th>Score</th>
+                    <th>Reply Draft</th>
                   </tr>
                 </thead>
                 <tbody id="reviewsTableBody">
                   <tr>
-                    <td colspan="6" class="table-empty-cell">
-                      Upload a CSV/Excel file or load the sample dataset to inspect individual review scores.
-                    </td>
+                    <td colspan="6" class="table-empty-cell">Loading reviews...</td>
                   </tr>
                 </tbody>
               </table>
@@ -432,22 +604,33 @@
         <section id="section-insights" class="page-section" aria-labelledby="insightsHeading">
           <div class="section-header">
             <div>
-              <h2 id="insightsHeading" class="section-title">Customer Feedback Insights</h2>
-              <p class="section-desc">Evidence-backed themes, common complaints, appreciated strengths, and top positive/negative keywords.</p>
+              <h2 id="insightsHeading" class="section-title">Customer Feedback Insights &amp; Complaint Rankings</h2>
+              <p class="section-desc">Dynamically discovered topics, actual complaint counts, verbatim supporting text, and keyword trends.</p>
             </div>
           </div>
 
           <div id="insightsEmptyBanner" class="card empty-inline-card">
-            <p>No insights extracted yet. Analyze a review dataset to view real complaints, appreciated services, and keyword frequencies.</p>
+            <p>No insights extracted yet. Analyze a review dataset to view ranked complaints and dynamically discovered topics.</p>
           </div>
 
           <div id="insightsContent" class="hidden">
+            <!-- Dynamically Discovered Topics Strip -->
+            <div class="card mb-24">
+              <div class="topic-strip-head">
+                <div>
+                  <h3 class="card-title">Discovered Topics (Data-Driven)</h3>
+                  <p class="card-subtitle">Automatically adapted to <strong id="insightDomainLabel">General Business</strong> — combines broad operational clusters with dataset-specific phrases.</p>
+                </div>
+              </div>
+              <div id="discoveredTopicsChips" class="keyword-cloud"></div>
+            </div>
+
             <!-- Theme Breakdown Chart -->
             <article class="card chart-card mb-24">
               <div class="card-header-inline">
                 <div>
-                  <h3 class="card-title">Detected Service Themes: Positive vs. Negative Mentions</h3>
-                  <p class="card-subtitle">Only themes actually present in your uploaded reviews are displayed</p>
+                  <h3 class="card-title">Topics: Praise vs. Complaint Mentions</h3>
+                  <p class="card-subtitle">Mixed reviews contribute separately to both praise and complaint counts</p>
                 </div>
               </div>
               <div class="chart-container chart-container-tall">
@@ -455,48 +638,48 @@
               </div>
             </article>
 
-            <!-- Keywords Side-by-Side -->
+            <!-- Ranked Complaints & Appreciated Services -->
             <div class="two-col-grid mb-24">
               <article class="card">
-                <h3 class="card-title text-positive">Frequently Occurring Positive Keywords</h3>
-                <p class="card-subtitle">Top words appearing inside Positive customer reviews</p>
-                <div id="positiveKeywordsList" class="keyword-cloud"></div>
-              </article>
-
-              <article class="card">
-                <h3 class="card-title text-negative">Frequently Occurring Negative Keywords</h3>
-                <p class="card-subtitle">Top words appearing inside Negative customer reviews</p>
-                <div id="negativeKeywordsList" class="keyword-cloud"></div>
-              </article>
-            </div>
-
-            <!-- Complaints & Appreciated Services -->
-            <div class="two-col-grid mb-24">
-              <article class="card">
-                <h3 class="card-title">Common Customer Complaints</h3>
-                <p class="card-subtitle">Recurring pain points supported by actual negative review quotes</p>
+                <h3 class="card-title">Ranked Recurring Complaints</h3>
+                <p class="card-subtitle">Ordered strictly by actual review count with supporting customer text</p>
                 <div id="complaintsList" class="insight-stack"></div>
               </article>
 
               <article class="card">
-                <h3 class="card-title">Frequently Appreciated Services</h3>
-                <p class="card-subtitle">Strengths customers consistently praise in positive reviews</p>
+                <h3 class="card-title">Frequently Appreciated Strengths</h3>
+                <p class="card-subtitle">Topics customers praise across positive and mixed reviews</p>
                 <div id="appreciatedList" class="insight-stack"></div>
+              </article>
+            </div>
+
+            <!-- Keywords Side-by-Side -->
+            <div class="two-col-grid mb-24">
+              <article class="card">
+                <h3 class="card-title text-positive">Frequent Praise Keywords</h3>
+                <p class="card-subtitle">Top English, Tamil &amp; Thanglish words inside praised reviews</p>
+                <div id="positiveKeywordsList" class="keyword-cloud"></div>
+              </article>
+
+              <article class="card">
+                <h3 class="card-title text-negative">Frequent Complaint Keywords</h3>
+                <p class="card-subtitle">Top English, Tamil &amp; Thanglish words inside complained reviews</p>
+                <div id="negativeKeywordsList" class="keyword-cloud"></div>
               </article>
             </div>
 
             <!-- Areas Requiring Improvement -->
             <article class="card">
               <h3 class="card-title">Areas Requiring Improvement</h3>
-              <p class="card-subtitle">Prioritized by volume and percentage of negative mentions in your dataset</p>
+              <p class="card-subtitle">Prioritized by actual complaint volume and topic negative rate</p>
               <div class="table-responsive">
                 <table class="reviews-table">
                   <thead>
                     <tr>
-                      <th>Area / Theme</th>
-                      <th>Observed Focus</th>
-                      <th>Negative Mentions</th>
-                      <th>Theme Negative Rate</th>
+                      <th>Topic / Area</th>
+                      <th>Observed Terms</th>
+                      <th>Complaint Reviews</th>
+                      <th>Topic Neg Rate</th>
                       <th>Priority</th>
                     </tr>
                   </thead>
@@ -507,17 +690,118 @@
           </div>
         </section>
 
-        <!-- ==================== 5. BUSINESS RECOMMENDATIONS SECTION ==================== -->
+        <!-- ==================== 5. HISTORY & COMPARE SECTION ==================== -->
+        <section id="section-compare" class="page-section" aria-labelledby="compareHeading">
+          <div class="section-header">
+            <div>
+              <h2 id="compareHeading" class="section-title">Saved History &amp; Comparisons</h2>
+              <p class="section-desc">Compare businesses/branches side-by-side, track monthly trends, and reopen any earlier saved analysis.</p>
+            </div>
+            <button id="refreshCompareBtn" class="btn btn-outline btn-sm" type="button">Refresh Data</button>
+          </div>
+
+          <!-- Location / Business Comparison -->
+          <div class="card mb-24">
+            <div class="card-header-inline">
+              <div>
+                <h3 class="card-title">Compare Businesses / Branches</h3>
+                <p class="card-subtitle">Side-by-side sentiment rates, top complaints, and review volume across separate saved records</p>
+              </div>
+            </div>
+            <div class="chart-container mb-16">
+              <canvas id="locationCompareChart"></canvas>
+            </div>
+            <div class="table-responsive">
+              <table class="reviews-table">
+                <thead>
+                  <tr>
+                    <th>Business / Branch</th>
+                    <th>Reviews</th>
+                    <th>Positive %</th>
+                    <th>Mixed %</th>
+                    <th>Negative %</th>
+                    <th>Avg Score</th>
+                    <th>Top Complaint</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="locationCompareBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Monthly Comparison -->
+          <div class="card mb-24">
+            <div class="compare-month-header">
+              <div>
+                <h3 class="card-title">Compare Monthly Results</h3>
+                <p class="card-subtitle">See how sentiment and complaint volume shifted from one month to another</p>
+              </div>
+              <div class="month-controls">
+                <select id="monthlyBizSelect" class="form-select" aria-label="Choose business for monthly trend"></select>
+                <select id="monthASelect" class="form-select" aria-label="Month A"></select>
+                <span class="date-sep">vs</span>
+                <select id="monthBSelect" class="form-select" aria-label="Month B"></select>
+              </div>
+            </div>
+
+            <div id="monthlyDeltaGrid" class="delta-grid mb-16"></div>
+
+            <div class="chart-container mb-16">
+              <canvas id="compareMonthlyChart"></canvas>
+            </div>
+
+            <div class="table-responsive">
+              <table class="reviews-table">
+                <thead>
+                  <tr>
+                    <th>Month</th>
+                    <th>Total</th>
+                    <th>Positive</th>
+                    <th>Mixed</th>
+                    <th>Negative</th>
+                    <th>Avg Score</th>
+                    <th>Top Complaint</th>
+                  </tr>
+                </thead>
+                <tbody id="monthlyTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Saved Analysis History -->
+          <div class="card">
+            <h3 class="card-title">Reopen Earlier Analyses</h3>
+            <p class="card-subtitle">Every upload is saved with duplicate/skipped counts so you can revisit any snapshot anytime</p>
+            <div class="table-responsive">
+              <table class="reviews-table">
+                <thead>
+                  <tr>
+                    <th>Date / Time</th>
+                    <th>Business / Branch</th>
+                    <th>File / Label</th>
+                    <th>Added / Dupes</th>
+                    <th>Pos / Neg / Mix</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="historyTableBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- ==================== 6. RECOMMENDATIONS SECTION ==================== -->
         <section id="section-recommendations" class="page-section" aria-labelledby="recsHeading">
           <div class="section-header">
             <div>
               <h2 id="recsHeading" class="section-title">Business Recommendations</h2>
-              <p class="section-desc">Practical action plans strictly grounded in detected review themes, counts, and real customer quotes.</p>
+              <p class="section-desc">Relevant improvements anchored strictly to ranked complaint counts, observed terms, and supporting customer quotes.</p>
             </div>
           </div>
 
           <div id="recsEmptyBanner" class="card empty-inline-card">
-            <p>Upload and analyze customer reviews to generate tailored, evidence-backed business recommendations.</p>
+            <p>Analyze customer reviews to generate domain-aware, evidence-backed recommendations.</p>
           </div>
 
           <div id="recommendationsGrid" class="recs-grid"></div>
@@ -526,7 +810,78 @@
     </div>
   </div>
 
-  <!-- Chart.js (local copy with CDN fallback) -->
+  <!-- ==================== REPLY DRAFT MODAL ==================== -->
+  <div id="replyModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="replyModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <h3 id="replyModalTitle" class="modal-title">Draft &amp; Edit Review Reply</h3>
+          <p id="replyModalMeta" class="card-subtitle"></p>
+        </div>
+        <button id="closeReplyModalBtn" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="review-preview-box">
+          <p id="replyReviewText" class="reply-review-text"></p>
+          <div id="replyReviewExtracts" class="reply-extracts"></div>
+        </div>
+
+        <div class="reply-gen-bar">
+          <label for="replyToneSelect" class="field-label" style="margin:0;">Smart Draft Tone:</label>
+          <select id="replyToneSelect" class="form-select" style="max-width:210px;">
+            <option value="professional">Professional (English)</option>
+            <option value="warm">Warm &amp; Empathetic</option>
+            <option value="bilingual">Bilingual (Thanglish)</option>
+          </select>
+          <button id="generateDraftBtn" class="btn btn-outline btn-sm" type="button">Generate Smart Draft</button>
+        </div>
+
+        <label for="replyTextarea" class="field-label mt-10">Editable Reply</label>
+        <textarea id="replyTextarea" class="form-textarea" rows="6" placeholder="Write or generate a reply, then customize before saving..."></textarea>
+        <small id="replySavedHint" class="help-text"></small>
+      </div>
+
+      <div class="modal-footer">
+        <button id="copyReplyBtn" class="btn btn-outline btn-sm" type="button">Copy Reply</button>
+        <button id="saveReplyBtn" class="btn btn-primary btn-sm" type="button">Save Reply</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== NEW BUSINESS MODAL ==================== -->
+  <div id="newBizModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="newBizModalTitle">
+    <div class="modal-card modal-card-sm">
+      <div class="modal-header">
+        <h3 id="newBizModalTitle" class="modal-title">Add Business or Branch</h3>
+        <button id="closeNewBizModalBtn" class="modal-close" type="button" aria-label="Close modal">&times;</button>
+      </div>
+      <form id="newBizForm">
+        <div class="modal-body">
+          <label class="field-label" for="modalBizName">Business / Branch Name *</label>
+          <input id="modalBizName" type="text" class="form-input mb-12" placeholder="e.g. City Care Hospital – Madurai" required />
+
+          <label class="field-label" for="modalBizLocation">Location / City</label>
+          <input id="modalBizLocation" type="text" class="form-input mb-12" placeholder="e.g. KK Nagar, Madurai" />
+
+          <label class="field-label" for="modalBizType">Business Type</label>
+          <select id="modalBizType" class="form-select">
+            <option value="General Business">Auto-detect from reviews</option>
+            <option value="Healthcare / Hospital">Healthcare / Hospital</option>
+            <option value="Education / Training Institute">Education / Training Institute</option>
+            <option value="Hospitality / Restaurant">Hospitality / Restaurant</option>
+            <option value="Retail / E-commerce">Retail / E-commerce</option>
+            <option value="SaaS / Software">SaaS / Software</option>
+          </select>
+        </div>
+        <div class="modal-footer">
+          <button id="cancelNewBizBtn" class="btn btn-ghost btn-sm" type="button">Cancel</button>
+          <button class="btn btn-primary btn-sm" type="submit">Create Workspace</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
   <script src="{{ url_for('static', filename='js/chart.umd.min.js') }}"></script>
   <script src="{{ url_for('static', filename='js/script.js') }}"></script>
 </body>
